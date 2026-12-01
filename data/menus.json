@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "generated_at": "2026-11-30T23:27:50.202420+03:00",
-    "generated_at_readable": "30.11.2026 23:27",
+    "generated_at": "2026-12-02T01:00:58.369230+03:00",
+    "generated_at_readable": "02.12.2026 01:00",
     "restaurant_count": 6,
     "area": "Otaniemi / Espoo",
     "version": "1.0.0"
@@ -1182,15 +1182,6 @@
               ]
             },
             {
-              "title": "Kermaperunoita",
-              "diets": [
-                "A",
-                "G",
-                "ILM",
-                "L"
-              ]
-            },
-            {
               "title": "Kanaa Kiovan tapaan",
               "diets": [
                 "A",
@@ -1579,48 +1570,42 @@
           "day_en": "Monday",
           "short_fi": "Ma",
           "short_en": "Mon",
-          "dishes": []
-        },
-        "tue": {
-          "day_key": "tue",
-          "day_fi": "Tiistai",
-          "day_en": "Tuesday",
-          "short_fi": "Ti",
-          "short_en": "Tue",
           "dishes": [
             {
-              "title": "MIN Chef: Pepperoni Pinsa",
-              "price": "14,00 €",
-              "diets": [
-                "L"
-              ]
-            },
-            {
-              "title": "MIN Chef: Tomaatti ja mozzarella Pinsa",
-              "price": "14,00 €",
-              "diets": []
-            },
-            {
-              "title": "Lisäkekeitto Bataattisosekeittoa",
-              "price": "",
+              "title": "MIN Chef: Naudan lehtipihvi, paahdettua valkosipuli-punaviinikastiketta, ranskalaisia ja wokattuja kasviksia",
+              "price": "17,05 €",
               "diets": [
                 "G",
-                "L"
+                "M"
               ]
             },
             {
-              "title": "MIN Lunch buffet Italialaisia kasvispyöryköitä pesto-tomaattikastikkeessa ja salviapastaa",
+              "title": "MIN Chef: Seafood bowl, nuudeleita ja vihanneksia",
               "price": "14,00 €",
               "diets": [
                 "M"
               ]
             },
             {
-              "title": "MIN Lunch buffet Libanonilaista broilerinfilettä, kurkumariisiä ja valkosipulimajoneesia",
+              "title": "Lisäkekeitto Palsternakkasosekeittoa",
               "price": "",
               "diets": [
                 "G",
                 "L"
+              ]
+            },
+            {
+              "title": "MIN Lunch buffet Quornia hoisinkastikkeessa, juuresriisiä ja vegaanista limemajoneesia",
+              "price": "14,00 €",
+              "diets": [
+                "M"
+              ]
+            },
+            {
+              "title": "MIN Lunch buffet Lihapullia arrabbiatakastikeessa ja paahdettuja ricottaperunoita",
+              "price": "",
+              "diets": [
+                "G"
               ]
             },
             {
@@ -1633,6 +1618,14 @@
             }
           ]
         },
+        "tue": {
+          "day_key": "tue",
+          "day_fi": "Tiistai",
+          "day_en": "Tuesday",
+          "short_fi": "Ti",
+          "short_en": "Tue",
+          "dishes": []
+        },
         "wed": {
           "day_key": "wed",
           "day_fi": "Keskiviikko",
@@ -1641,14 +1634,14 @@
           "short_en": "Wed",
           "dishes": [
             {
-              "title": "MIN Chef: Shanghai taco broilerilla",
+              "title": "MIN Chef: Pepperoni Pinsa",
               "price": "14,00 €",
               "diets": [
                 "M"
               ]
             },
             {
-              "title": "MIN Chef: Shanghai taco mureilla kauralastuilla",
+              "title": "MIN Chef: Pinsa tomaattilla ja mozzarellalla",
               "price": "14,00 €",
               "diets": [
                 "M"
