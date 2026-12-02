@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "generated_at": "2026-12-02T01:00:58.369230+03:00",
-    "generated_at_readable": "02.12.2026 01:00",
+    "generated_at": "2026-12-02T07:52:40.236632+03:00",
+    "generated_at_readable": "02.12.2026 07:52",
     "restaurant_count": 6,
     "area": "Otaniemi / Espoo",
     "version": "1.0.0"
@@ -1624,47 +1624,41 @@
           "day_en": "Tuesday",
           "short_fi": "Ti",
           "short_en": "Tue",
-          "dishes": []
-        },
-        "wed": {
-          "day_key": "wed",
-          "day_fi": "Keskiviikko",
-          "day_en": "Wednesday",
-          "short_fi": "Ke",
-          "short_en": "Wed",
           "dishes": [
             {
-              "title": "MIN Chef: Pepperoni Pinsa",
+              "title": "MIN Chef: Shanghai taco broilerilla",
               "price": "14,00 €",
               "diets": [
                 "M"
               ]
             },
             {
-              "title": "MIN Chef: Pinsa tomaattilla ja mozzarellalla",
+              "title": "MIN Chef: Shanghai taco mureilla kauralastuilla",
               "price": "14,00 €",
               "diets": [
                 "M"
               ]
             },
             {
-              "title": "Lisäkekeitto Parsakeittoa",
+              "title": "Lisäkekeitto Bataattisosekeittoa",
               "price": "",
               "diets": [
+                "G",
                 "L"
               ]
             },
             {
-              "title": "MIN Lunch buffet Garam masala -tofua ja basmatiriisiä",
+              "title": "MIN Lunch buffet Italialaisia kasvispyöryköitä pesto-tomaattikastikkeessa ja salviapastaa",
               "price": "14,00 €",
               "diets": [
                 "M"
               ]
             },
             {
-              "title": "MIN Lunch buffet Jauhelihalasagnea",
+              "title": "MIN Lunch buffet Libanonilaista broilerinfilettä, kurkumariisiä ja valkosipulimajoneesia",
               "price": "",
               "diets": [
+                "G",
                 "L"
               ]
             },
@@ -1672,10 +1666,19 @@
               "title": "MIN Sweet",
               "price": "",
               "diets": [
-                "G"
+                "G",
+                "L"
               ]
             }
           ]
+        },
+        "wed": {
+          "day_key": "wed",
+          "day_fi": "Keskiviikko",
+          "day_en": "Wednesday",
+          "short_fi": "Ke",
+          "short_en": "Wed",
+          "dishes": []
         },
         "thu": {
           "day_key": "thu",
