@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "generated_at": "2026-12-02T07:52:40.236632+03:00",
-    "generated_at_readable": "02.12.2026 07:52",
+    "generated_at": "2026-12-03T06:15:29.526738+03:00",
+    "generated_at_readable": "03.12.2026 06:15",
     "restaurant_count": 6,
     "area": "Otaniemi / Espoo",
     "version": "1.0.0"
@@ -801,6 +801,15 @@
               ]
             },
             {
+              "title": "Nakki-stroganoff suolakurkuilla ja smetanalla (L+G+VS) paahdetut lohkoperunat (VE+G)",
+              "diets": [
+                "G",
+                "L",
+                "VE",
+                "VS"
+              ]
+            },
+            {
               "title": "Talon vegaaniset punajuuripihvit (VE+G) yrttimajoneesi (VE+G) riisi (VE+G)",
               "diets": [
                 "G",
@@ -902,20 +911,18 @@
               ]
             },
             {
+              "title": "Mehevää kanan filettä bearnaisekastikkeella (VL+G)",
+              "diets": [
+                "G",
+                "VL"
+              ]
+            },
+            {
               "title": "Sahrami-rapurisotto tuoreilla yrteillä (L+G+VS) parmesaani (VL+G)",
               "diets": [
                 "G",
                 "L",
                 "VL",
-                "VS"
-              ]
-            },
-            {
-              "title": "Nakki-stroganoff suolakurkuilla ja smetanalla (L+G+VS) paahdetut lohkoperunat (VE+G)",
-              "diets": [
-                "G",
-                "L",
-                "VE",
                 "VS"
               ]
             },
@@ -1678,7 +1685,50 @@
           "day_en": "Wednesday",
           "short_fi": "Ke",
           "short_en": "Wed",
-          "dishes": []
+          "dishes": [
+            {
+              "title": "MIN Chef: Pepperoni Pinsa",
+              "price": "14,00 €",
+              "diets": [
+                "L"
+              ]
+            },
+            {
+              "title": "MIN Chef: Pinsa tomaattilla ja mozzarellalla",
+              "price": "14,00 €",
+              "diets": []
+            },
+            {
+              "title": "Lisäkekeitto Parsakeittoa",
+              "price": "",
+              "diets": [
+                "G",
+                "L"
+              ]
+            },
+            {
+              "title": "MIN Lunch buffet Garam masala -tofua ja basmatiriisiä",
+              "price": "14,00 €",
+              "diets": [
+                "G",
+                "M"
+              ]
+            },
+            {
+              "title": "MIN Lunch buffet Jauhelihalasagnea",
+              "price": "",
+              "diets": [
+                "L"
+              ]
+            },
+            {
+              "title": "MIN Sweet",
+              "price": "",
+              "diets": [
+                "G"
+              ]
+            }
+          ]
         },
         "thu": {
           "day_key": "thu",
@@ -1686,51 +1736,7 @@
           "day_en": "Thursday",
           "short_fi": "To",
           "short_en": "Thu",
-          "dishes": [
-            {
-              "title": "MIN Chef: Teriyaki-paahdettu lohi ja wokattuja kasviksia",
-              "price": "14,00 €",
-              "diets": [
-                "M"
-              ]
-            },
-            {
-              "title": "MIN Chef: Paistettuja dumplingseja, tofua ja nuudeleita",
-              "price": "14,00 €",
-              "diets": [
-                "M"
-              ]
-            },
-            {
-              "title": "Lisäkekeitto Metsäsienikeittoa",
-              "price": "",
-              "diets": [
-                "G",
-                "L"
-              ]
-            },
-            {
-              "title": "MIN Lunch buffet Härkis-ratatouillea ja täysjyväriisiä sekä lime-yrttimajoneesia",
-              "price": "14,00 €",
-              "diets": [
-                "G",
-                "M"
-              ]
-            },
-            {
-              "title": "MIN Lunch buffet Grillattuja broilerin paistileikkeitä, paahdettua perunaa ja aurajuustoranskankermaa",
-              "price": "",
-              "diets": [
-                "G",
-                "L"
-              ]
-            },
-            {
-              "title": "MIN Sweet",
-              "price": "",
-              "diets": []
-            }
-          ]
+          "dishes": []
         },
         "fri": {
           "day_key": "fri",
