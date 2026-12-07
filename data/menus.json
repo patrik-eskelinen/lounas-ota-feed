@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "generated_at": "2026-12-04T19:18:32.045193+03:00",
-    "generated_at_readable": "04.12.2026 19:18",
+    "generated_at": "2026-12-07T17:21:52.079647+03:00",
+    "generated_at_readable": "07.12.2026 17:21",
     "restaurant_count": 6,
     "area": "Otaniemi / Espoo",
     "version": "1.0.0"
@@ -338,11 +338,11 @@
               "diets": []
             },
             {
-              "title": "Siskonmakkarakeittoa G, M, SE",
+              "title": "Makkarakeittoa G, M, VS",
               "diets": [
                 "G",
                 "M",
-                "SE"
+                "VS"
               ]
             },
             {
@@ -441,7 +441,7 @@
           "short_en": "Fri",
           "dishes": [
             {
-              "title": "Kasvislasagne L, KA*",
+              "title": "Kasviskaaliikääryleitä G, L*",
               "diets": [
                 "KASVIS"
               ]
@@ -1094,17 +1094,66 @@
           "short_en": "Mon",
           "dishes": [
             {
-              "title": "Purjo-perunasosekeittoa",
+              "title": "Tattikeittoa",
               "diets": [
                 "A",
                 "G",
-                "ILM",
                 "L",
                 "VS"
               ]
             },
             {
-              "title": "BBQ maustettua Unlimited® jauhismuru pastaa",
+              "title": "Paistettua tofua ja sitruuna-aiolia",
+              "diets": [
+                "A",
+                "ILM",
+                "L",
+                "M",
+                "VE",
+                "VS"
+              ]
+            },
+            {
+              "title": "Pitaleipä",
+              "diets": [
+                "A",
+                "L",
+                "M",
+                "VE"
+              ]
+            },
+            {
+              "title": "Sitruuna-aiolia",
+              "diets": [
+                "A",
+                "G",
+                "ILM",
+                "L",
+                "M",
+                "VE",
+                "VS"
+              ]
+            },
+            {
+              "title": "Broilerifileetä Tandoori",
+              "diets": [
+                "A",
+                "G",
+                "L",
+                "VS"
+              ]
+            },
+            {
+              "title": "Basmatiriisiä",
+              "diets": [
+                "G",
+                "L",
+                "M",
+                "VE"
+              ]
+            },
+            {
+              "title": "Rukiilla ja siemenillä paneroitua seitifileetä",
               "diets": [
                 "*",
                 "A",
@@ -1113,21 +1162,102 @@
               ]
             },
             {
-              "title": "Chilipaahdettua kirjolohta",
+              "title": "Tillikermaviiliä",
+              "diets": [
+                "A",
+                "G",
+                "L"
+              ]
+            },
+            {
+              "title": "Keitettyjä perunoita",
               "diets": [
                 "*",
                 "A",
                 "G",
+                "ILM",
                 "L",
-                "M"
+                "M",
+                "VE"
               ]
             },
             {
-              "title": "Ruohosipuliranskankermakastiketta",
+              "title": "Luumu-piparirahkaa",
+              "diets": [
+                "A",
+                "L"
+              ]
+            }
+          ]
+        },
+        "tue": {
+          "day_key": "tue",
+          "day_fi": "Tiistai",
+          "day_en": "Tuesday",
+          "short_fi": "Ti",
+          "short_en": "Tue",
+          "dishes": [
+            {
+              "title": "Punajuurisosekeittoa",
+              "diets": [
+                "*",
+                "A",
+                "G",
+                "ILM",
+                "L"
+              ]
+            },
+            {
+              "title": "Meidän keittiön kukkakaali-manchegopihvejä",
+              "diets": [
+                "A",
+                "ILM",
+                "L"
+              ]
+            },
+            {
+              "title": "Salsa verde",
+              "diets": [
+                "A",
+                "G",
+                "L",
+                "M",
+                "VE",
+                "VS"
+              ]
+            },
+            {
+              "title": "Juustokuorrutettua uunimakkaraa",
+              "diets": [
+                "A",
+                "G",
+                "L"
+              ]
+            },
+            {
+              "title": "Sinappirelishiä",
               "diets": [
                 "A",
                 "G",
                 "ILM",
+                "L",
+                "M",
+                "VE"
+              ]
+            },
+            {
+              "title": "Perunamuusia",
+              "diets": [
+                "A",
+                "G",
+                "L"
+              ]
+            },
+            {
+              "title": "Puna-ahventa ja piparjuurihollandaisea",
+              "diets": [
+                "A",
+                "G",
                 "L"
               ]
             },
@@ -1143,60 +1273,25 @@
               ]
             },
             {
-              "title": "Lihapullia",
+              "title": "Talon mokkapala",
               "diets": [
                 "A",
-                "G",
-                "M"
-              ]
-            },
-            {
-              "title": "Kermakastiketta",
-              "diets": [
-                "A",
-                "G",
-                "L"
-              ]
-            },
-            {
-              "title": "Perunamuusia",
-              "diets": [
-                "A",
-                "G",
-                "L"
-              ]
-            },
-            {
-              "title": "Hillottua puolukkaa",
-              "diets": [
-                "G",
-                "L",
-                "M",
-                "VE"
-              ]
-            },
-            {
-              "title": "Tyrnirahkaa",
-              "diets": [
-                "A",
-                "G",
-                "L"
+                "VL"
               ]
             }
           ]
         },
-        "tue": {
-          "day_key": "tue",
-          "day_fi": "Tiistai",
-          "day_en": "Tuesday",
-          "short_fi": "Ti",
-          "short_en": "Tue",
+        "wed": {
+          "day_key": "wed",
+          "day_fi": "Keskiviikko",
+          "day_en": "Wednesday",
+          "short_fi": "Ke",
+          "short_en": "Wed",
           "dishes": [
             {
-              "title": "Mausteista linssisosekeittoa",
+              "title": "Linssikeittoa Thai Style",
               "diets": [
                 "*",
-                "A",
                 "G",
                 "ILM",
                 "L",
@@ -1206,45 +1301,21 @@
               ]
             },
             {
-              "title": "Välimerellistä kasvismunakasta",
+              "title": "Tattilasagnea",
               "diets": [
                 "A",
-                "ILM",
-                "L"
-              ]
-            },
-            {
-              "title": "Paahdettuja siemeniä",
-              "diets": [
-                "G",
                 "L",
-                "M",
-                "VE"
-              ]
-            },
-            {
-              "title": "Rucolaa",
-              "diets": [
-                "G",
-                "L",
-                "M",
-                "VE"
-              ]
-            },
-            {
-              "title": "Mureaa possua punaviinikastikkeessa",
-              "diets": [
-                "G",
-                "L",
-                "M",
                 "VS"
               ]
             },
             {
-              "title": "Kanaa Kiovan tapaan",
+              "title": "Broilerin fileetä maapähkinäkastikkeessa - Chicken Satay",
               "diets": [
+                "*",
                 "A",
+                "G",
                 "L",
+                "M",
                 "VS"
               ]
             },
@@ -1258,17 +1329,7 @@
               ]
             },
             {
-              "title": "Tomaattimajoneesia",
-              "diets": [
-                "A",
-                "G",
-                "ILM",
-                "L",
-                "M"
-              ]
-            },
-            {
-              "title": "Marjapiirakkaa",
+              "title": "Meidän keittiön lihamureketta",
               "diets": [
                 "A",
                 "L",
@@ -1276,61 +1337,8 @@
               ]
             },
             {
-              "title": "Vaniljakermavaahtoa",
+              "title": "Haudutettua sipulia",
               "diets": [
-                "A",
-                "G",
-                "L"
-              ]
-            }
-          ]
-        },
-        "wed": {
-          "day_key": "wed",
-          "day_fi": "Keskiviikko",
-          "day_en": "Wednesday",
-          "short_fi": "Ke",
-          "short_en": "Wed",
-          "dishes": [
-            {
-              "title": "Kukkakaalisosekeittoa",
-              "diets": [
-                "*",
-                "A",
-                "G",
-                "ILM",
-                "L"
-              ]
-            },
-            {
-              "title": "Metsäsieniohukaisia",
-              "diets": [
-                "*",
-                "A",
-                "ILM",
-                "L"
-              ]
-            },
-            {
-              "title": "Raejuusto skagenia",
-              "diets": [
-                "A",
-                "G",
-                "L"
-              ]
-            },
-            {
-              "title": "Kirjolohicoulibiac",
-              "diets": [
-                "A",
-                "ILM",
-                "L"
-              ]
-            },
-            {
-              "title": "Marinoitua lehtikaalia",
-              "diets": [
-                "A",
                 "G",
                 "L",
                 "M",
@@ -1338,37 +1346,31 @@
               ]
             },
             {
-              "title": "Rapeaa kanaa korealaisittain - Chicken Gochujang",
+              "title": "Sipulikastiketta",
               "diets": [
                 "A",
-                "L",
-                "M"
+                "G",
+                "L"
               ]
             },
             {
-              "title": "Hunaja-limemajoneesia",
+              "title": "Keitettyjä perunoita",
               "diets": [
                 "*",
                 "A",
                 "G",
-                "L",
-                "M"
-              ]
-            },
-            {
-              "title": "Paistettua riisiä",
-              "diets": [
-                "G",
+                "ILM",
                 "L",
                 "M",
-                "VS"
+                "VE"
               ]
             },
             {
-              "title": "Mansikka-rahkakääretorttua",
+              "title": "Kanelimunkki",
               "diets": [
                 "A",
-                "L"
+                "L",
+                "VE"
               ]
             }
           ]
@@ -1381,19 +1383,9 @@
           "short_en": "Thu",
           "dishes": [
             {
-              "title": "Hernekeittoa",
+              "title": "Basilikalla maustettua tomaattikeittoa",
               "diets": [
                 "*",
-                "A",
-                "G",
-                "ILM",
-                "L",
-                "M"
-              ]
-            },
-            {
-              "title": "Currylla maustettuja kukkakaalipyöryköitä - Aloo Gobi",
-              "diets": [
                 "G",
                 "ILM",
                 "L",
@@ -1403,7 +1395,7 @@
               ]
             },
             {
-              "title": "Limellä maustettua kurkku-soijagurttia",
+              "title": "Soija-luomukasvisbolognesea",
               "diets": [
                 "*",
                 "A",
@@ -1411,21 +1403,24 @@
                 "ILM",
                 "L",
                 "M",
-                "VE",
+                "VE"
+              ]
+            },
+            {
+              "title": "Bolognesekastiketta",
+              "diets": [
+                "*",
+                "A",
+                "G",
+                "L",
+                "M",
                 "VS"
               ]
             },
             {
-              "title": "Artesaanimakkaraa, salsiccia ja bratvurstia",
+              "title": "Broileria sinihomejuustokastikkeessa",
               "diets": [
-                "G",
-                "L",
-                "M"
-              ]
-            },
-            {
-              "title": "Smetanassa haudutettua hapankaalia ja omenaa",
-              "diets": [
+                "*",
                 "A",
                 "G",
                 "ILM",
@@ -1433,23 +1428,48 @@
               ]
             },
             {
-              "title": "Paneroitua kampelafileetä feta-pinaattitäytteellä",
+              "title": "Kylmäsavukirjolohikastiketta",
               "diets": [
-                "A",
-                "G"
-              ]
-            },
-            {
-              "title": "Tartarkastiketta",
-              "diets": [
+                "*",
                 "A",
                 "G",
+                "ILM",
                 "L",
-                "M"
+                "VS"
               ]
             },
             {
-              "title": "Perunamuusia",
+              "title": "Spagettia",
+              "diets": [
+                "A",
+                "ILM",
+                "L",
+                "M",
+                "VE"
+              ]
+            },
+            {
+              "title": "Luomutäysjyväpastaa",
+              "diets": [
+                "*",
+                "A",
+                "ILM",
+                "L",
+                "M",
+                "VE"
+              ]
+            },
+            {
+              "title": "Rigatonipastaa",
+              "diets": [
+                "A",
+                "L",
+                "M",
+                "VE"
+              ]
+            },
+            {
+              "title": "Juustoraastetta",
               "diets": [
                 "A",
                 "G",
@@ -1457,14 +1477,7 @@
               ]
             },
             {
-              "title": "Meidän keittiön pannukakkua",
-              "diets": [
-                "A",
-                "L"
-              ]
-            },
-            {
-              "title": "Omenahilloa",
+              "title": "Paahdettuja kirsikkatomaatteja",
               "diets": [
                 "G",
                 "L",
@@ -1473,7 +1486,31 @@
               ]
             },
             {
-              "title": "Vaniljakermavaahtoa",
+              "title": "Paahdettuja kurpitsansiemeniä",
+              "diets": [
+                "G",
+                "L",
+                "M",
+                "VE"
+              ]
+            },
+            {
+              "title": "Ohukaisia",
+              "diets": [
+                "A"
+              ]
+            },
+            {
+              "title": "Raparperi-mansikkahilloketta",
+              "diets": [
+                "G",
+                "L",
+                "M",
+                "VE"
+              ]
+            },
+            {
+              "title": "Kinuskikermavaahtoa",
               "diets": [
                 "A",
                 "G",
@@ -1490,109 +1527,113 @@
           "short_en": "Fri",
           "dishes": [
             {
-              "title": "Myskikurpitsasosekeittoa",
-              "diets": [
-                "*",
-                "A",
-                "G",
-                "ILM",
-                "L",
-                "VS"
-              ]
-            },
-            {
-              "title": "Maustettua nyhtökauraa ja kevätsipulia",
-              "diets": [
-                "*",
-                "A",
-                "G",
-                "ILM",
-                "L",
-                "M",
-                "VE"
-              ]
-            },
-            {
-              "title": "Barbeque -broileria ja maissia",
+              "title": "Kermaista kirjolohikeittoa",
               "diets": [
                 "A",
                 "G",
                 "ILM",
+                "L"
+              ]
+            },
+            {
+              "title": "Falafel Hot Dog, punakaalia, granaattiomenaa ja chilimajoneesia",
+              "diets": [
+                "A",
+                "ILM",
                 "L",
                 "M",
+                "VE",
                 "VS"
               ]
             },
             {
-              "title": "Täysjyvävehnätortillaa",
+              "title": "Hot dog nakilla",
               "diets": [
                 "A",
                 "L",
-                "M",
-                "VE"
+                "M"
               ]
             },
             {
-              "title": "Tuoretomaattisalsaa",
-              "diets": [
-                "G",
-                "L",
-                "M",
-                "VE"
-              ]
-            },
-            {
-              "title": "Guacamolejogurttia",
+              "title": "Pulled chicken -hot dog",
               "diets": [
                 "A",
-                "G",
-                "L",
-                "VS"
+                "L"
               ]
             },
             {
-              "title": "Nachoja",
+              "title": "Coleslaw",
               "diets": [
                 "A",
-                "G",
-                "L",
-                "M",
-                "VE"
-              ]
-            },
-            {
-              "title": "Porsaan lehtipihvi",
-              "diets": [
                 "G",
                 "L",
                 "M"
               ]
             },
             {
-              "title": "Choronkastiketta",
+              "title": "Pikkelöityä punakaalia",
               "diets": [
+                "A",
+                "G",
+                "L",
+                "M",
+                "VE",
+                "VS"
+              ]
+            },
+            {
+              "title": "Punasipuli-kurkkusalaattia",
+              "diets": [
+                "G",
+                "L",
+                "M",
+                "VE"
+              ]
+            },
+            {
+              "title": "Marinoitua punasipulia",
+              "diets": [
+                "G",
+                "L",
+                "M",
+                "VE"
+              ]
+            },
+            {
+              "title": "BBQ -majoneesia",
+              "diets": [
+                "A",
+                "G",
+                "L",
+                "M",
+                "VS"
+              ]
+            },
+            {
+              "title": "Chilijogurttia",
+              "diets": [
+                "*",
                 "A",
                 "G",
                 "L"
               ]
             },
             {
-              "title": "Valkosipuli-persiljavoita",
+              "title": "Wieninleike keittiön tapaan",
               "diets": [
                 "A",
-                "G",
                 "L",
-                "VS"
+                "M"
               ]
             },
             {
-              "title": "Ranskalaisia perunoita",
+              "title": "Perunamuusia",
               "diets": [
+                "*",
+                "A",
                 "G",
                 "ILM",
-                "L",
-                "M",
-                "VE"
+                "L"
               ]
             },
             {
@@ -1629,89 +1670,7 @@
           "day_en": "Monday",
           "short_fi": "Ma",
           "short_en": "Mon",
-          "dishes": [
-            {
-              "title": "MIN Chef: Naudan lehtipihvi, paahdettua valkosipuli-punaviinikastiketta, ranskalaisia ja wokattuja kasviksia",
-              "price": "17,05 €",
-              "diets": [
-                "G",
-                "M"
-              ]
-            },
-            {
-              "title": "MIN Chef: Seafood bowl, nuudeleita ja vihanneksia",
-              "price": "14,00 €",
-              "diets": [
-                "M"
-              ]
-            },
-            {
-              "title": "Lisäkekeitto Palsternakkasosekeittoa",
-              "price": "",
-              "diets": [
-                "G",
-                "L"
-              ]
-            },
-            {
-              "title": "MIN Lunch buffet Quornia hoisinkastikkeessa, juuresriisiä ja vegaanista limemajoneesia",
-              "price": "14,00 €",
-              "diets": [
-                "M"
-              ]
-            },
-            {
-              "title": "MIN Lunch buffet Lihapullia arrabbiatakastikeessa ja paahdettuja ricottaperunoita",
-              "price": "",
-              "diets": [
-                "G"
-              ]
-            },
-            {
-              "title": "MIN Sweet",
-              "price": "",
-              "diets": [
-                "G",
-                "L"
-              ]
-            },
-            {
-              "title": "MIN Chef: Vietnamilainen riisinuudelikulho ja katkarapuja",
-              "price": "14,00 €",
-              "diets": [
-                "M"
-              ]
-            },
-            {
-              "title": "MIN Chef: Vietnamilainen riisinuudelikulho ja pariloitua tofua",
-              "price": "14,00 €",
-              "diets": [
-                "M"
-              ]
-            },
-            {
-              "title": "Lisäkekeitto Kasvisborssikeittoa ja smetanaa",
-              "price": "",
-              "diets": [
-                "G",
-                "L"
-              ]
-            },
-            {
-              "title": "MIN Lunch buffet Vegepyöryköitä tomaattikastikkeessa, riisiä ja hernepestoa.",
-              "price": "",
-              "diets": [
-                "G"
-              ]
-            },
-            {
-              "title": "MIN Lunch buffet Kievin kanaa, paahdettua yrttiperunaa ja currymajoneesia",
-              "price": "14,00 €",
-              "diets": [
-                "VL"
-              ]
-            }
-          ]
+          "dishes": []
         },
         "tue": {
           "day_key": "tue",
@@ -1720,51 +1679,6 @@
           "short_fi": "Ti",
           "short_en": "Tue",
           "dishes": [
-            {
-              "title": "MIN Chef: Shanghai taco broilerilla",
-              "price": "14,00 €",
-              "diets": [
-                "M"
-              ]
-            },
-            {
-              "title": "MIN Chef: Shanghai taco mureilla kauralastuilla",
-              "price": "14,00 €",
-              "diets": [
-                "M"
-              ]
-            },
-            {
-              "title": "Lisäkekeitto Bataattisosekeittoa",
-              "price": "",
-              "diets": [
-                "G",
-                "L"
-              ]
-            },
-            {
-              "title": "MIN Lunch buffet Italialaisia kasvispyöryköitä pesto-tomaattikastikkeessa ja salviapastaa",
-              "price": "14,00 €",
-              "diets": [
-                "M"
-              ]
-            },
-            {
-              "title": "MIN Lunch buffet Libanonilaista broilerinfilettä, kurkumariisiä ja valkosipulimajoneesia",
-              "price": "",
-              "diets": [
-                "G",
-                "L"
-              ]
-            },
-            {
-              "title": "MIN Sweet",
-              "price": "",
-              "diets": [
-                "G",
-                "L"
-              ]
-            },
             {
               "title": "MIN Chef: Porsaan ulkofilepihviä, herkkusienikastiketta, rosmariiniperunaa ja kasviksia",
               "price": "15,50 €",
@@ -1802,6 +1716,13 @@
               "diets": [
                 "L"
               ]
+            },
+            {
+              "title": "MIN Sweet",
+              "price": "",
+              "diets": [
+                "G"
+              ]
             }
           ]
         },
@@ -1812,48 +1733,6 @@
           "short_fi": "Ke",
           "short_en": "Wed",
           "dishes": [
-            {
-              "title": "MIN Chef: Pepperoni Pinsa",
-              "price": "14,00 €",
-              "diets": [
-                "L"
-              ]
-            },
-            {
-              "title": "MIN Chef: Pinsa tomaattilla ja mozzarellalla",
-              "price": "14,00 €",
-              "diets": []
-            },
-            {
-              "title": "Lisäkekeitto Parsakeittoa",
-              "price": "",
-              "diets": [
-                "G",
-                "L"
-              ]
-            },
-            {
-              "title": "MIN Lunch buffet Garam masala -tofua ja basmatiriisiä",
-              "price": "14,00 €",
-              "diets": [
-                "G",
-                "M"
-              ]
-            },
-            {
-              "title": "MIN Lunch buffet Jauhelihalasagnea",
-              "price": "",
-              "diets": [
-                "L"
-              ]
-            },
-            {
-              "title": "MIN Sweet",
-              "price": "",
-              "diets": [
-                "G"
-              ]
-            },
             {
               "title": "MIN Chef: Broileri bowl jasmiiniriisillä ja kasviksilla",
               "price": "14,00 €",
@@ -1873,6 +1752,14 @@
               "title": "MIN Lunch buffet Perinteinen joululounas",
               "price": "",
               "diets": []
+            },
+            {
+              "title": "MIN Sweet",
+              "price": "",
+              "diets": [
+                "G",
+                "L"
+              ]
             }
           ]
         },
@@ -1883,49 +1770,6 @@
           "short_fi": "To",
           "short_en": "Thu",
           "dishes": [
-            {
-              "title": "MIN Chef: Teriyaki-paahdettu lohi ja wokattuja kasviksia",
-              "price": "14,00 €",
-              "diets": [
-                "M"
-              ]
-            },
-            {
-              "title": "MIN Chef: Paistettuja dumplingseja, tofua ja nuudeleita",
-              "price": "14,00 €",
-              "diets": [
-                "M"
-              ]
-            },
-            {
-              "title": "Lisäkekeitto Metsäsienikeittoa",
-              "price": "",
-              "diets": [
-                "G",
-                "L"
-              ]
-            },
-            {
-              "title": "MIN Lunch buffet Härkis-ratatouillea ja täysjyväriisiä sekä lime-yrttimajoneesia",
-              "price": "14,00 €",
-              "diets": [
-                "G",
-                "M"
-              ]
-            },
-            {
-              "title": "MIN Lunch buffet Grillattuja broilerin paistileikkeitä, paahdettua perunaa ja aurajuustoranskankermaa",
-              "price": "",
-              "diets": [
-                "G",
-                "L"
-              ]
-            },
-            {
-              "title": "MIN Sweet",
-              "price": "",
-              "diets": []
-            },
             {
               "title": "MIN Chef: Szechuan nautaa, kasviksia ja nuudeleita",
               "price": "14,00 €",
@@ -1963,6 +1807,11 @@
                 "G",
                 "L"
               ]
+            },
+            {
+              "title": "MIN Sweet",
+              "price": "",
+              "diets": []
             }
           ]
         },
