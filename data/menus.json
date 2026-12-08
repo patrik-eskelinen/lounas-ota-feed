@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "generated_at": "2026-12-07T23:57:14.160640+03:00",
-    "generated_at_readable": "07.12.2026 23:57",
+    "generated_at": "2026-12-08T17:58:56.332964+03:00",
+    "generated_at_readable": "08.12.2026 17:58",
     "restaurant_count": 6,
     "area": "Otaniemi / Espoo",
     "version": "1.0.0"
@@ -1273,11 +1273,8 @@
               ]
             },
             {
-              "title": "Talon mokkapala",
-              "diets": [
-                "A",
-                "VL"
-              ]
+              "title": "Talon Mokkapala sis pähkinää",
+              "diets": []
             }
           ]
         },
@@ -1670,50 +1667,44 @@
           "day_en": "Monday",
           "short_fi": "Ma",
           "short_en": "Mon",
-          "dishes": []
-        },
-        "tue": {
-          "day_key": "tue",
-          "day_fi": "Tiistai",
-          "day_en": "Tuesday",
-          "short_fi": "Ti",
-          "short_en": "Tue",
           "dishes": [
             {
-              "title": "MIN Chef: Porsaan ulkofilepihviä, herkkusienikastiketta, rosmariiniperunaa ja kasviksia",
-              "price": "15,50 €",
+              "title": "MIN Chef: Vietnamilainen riisinuudelikulho ja katkarapuja",
+              "price": "14,00 €",
               "diets": [
                 "G",
-                "L"
-              ]
-            },
-            {
-              "title": "MIN Chef: Grillattua lohta ja perunasalaattia",
-              "price": "15,50 €",
-              "diets": [
-                "G",
-                "L"
-              ]
-            },
-            {
-              "title": "Lisäkekeitto Inkivääri-porkkanasosekeittoa",
-              "price": "",
-              "diets": [
-                "G",
-                "L"
-              ]
-            },
-            {
-              "title": "MIN Lunch buffet Täytettyjä paprikoita, sitruunakastiketta ja jasmineriisiä",
-              "price": "",
-              "diets": [
                 "M"
               ]
             },
             {
-              "title": "MIN Lunch buffet Jauhelihapihvejä, sinappi- kermakastiketta ja perunamuusia",
+              "title": "MIN Chef: Vietnamilainen riisinuudelikulho ja pariloitua tofua",
               "price": "14,00 €",
               "diets": [
+                "G",
+                "M"
+              ]
+            },
+            {
+              "title": "Lisäkekeitto Kasvisborssikeittoa ja smetanaa",
+              "price": "",
+              "diets": [
+                "G",
+                "L"
+              ]
+            },
+            {
+              "title": "MIN Lunch buffet Vegepyöryköitä tomaattikastikkeessa, riisiä ja hernepestoa.",
+              "price": "",
+              "diets": [
+                "G",
+                "L"
+              ]
+            },
+            {
+              "title": "MIN Lunch buffet Kievin kanaa, paahdettua yrttiperunaa ja currymajoneesia",
+              "price": "14,00 €",
+              "diets": [
+                "G",
                 "L"
               ]
             },
@@ -1721,10 +1712,19 @@
               "title": "MIN Sweet",
               "price": "",
               "diets": [
-                "G"
+                "G",
+                "L"
               ]
             }
           ]
+        },
+        "tue": {
+          "day_key": "tue",
+          "day_fi": "Tiistai",
+          "day_en": "Tuesday",
+          "short_fi": "Ti",
+          "short_en": "Tue",
+          "dishes": []
         },
         "wed": {
           "day_key": "wed",
