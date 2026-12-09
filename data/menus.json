@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "generated_at": "2026-12-08T22:41:24.813946+03:00",
-    "generated_at_readable": "08.12.2026 22:41",
+    "generated_at": "2026-12-09T20:27:32.261094+03:00",
+    "generated_at_readable": "09.12.2026 20:27",
     "restaurant_count": 6,
     "area": "Otaniemi / Espoo",
     "version": "1.0.0"
@@ -1364,11 +1364,7 @@
             },
             {
               "title": "Kanelimunkki",
-              "diets": [
-                "A",
-                "L",
-                "VE"
-              ]
+              "diets": []
             }
           ]
         },
@@ -1724,7 +1720,55 @@
           "day_en": "Tuesday",
           "short_fi": "Ti",
           "short_en": "Tue",
-          "dishes": []
+          "dishes": [
+            {
+              "title": "MIN Chef: Porsaan ulkofilepihvi, herkkusienikastiketta, rosmariiniperunaa ja kasviksia",
+              "price": "15,50 €",
+              "diets": [
+                "G",
+                "L"
+              ]
+            },
+            {
+              "title": "MIN Chef: Grillattua lohta ja perunasalaattia",
+              "price": "15,50 €",
+              "diets": [
+                "G",
+                "M"
+              ]
+            },
+            {
+              "title": "Lisäkekeitto Inkivääri-porkkanasosekeittoa",
+              "price": "",
+              "diets": [
+                "G",
+                "M"
+              ]
+            },
+            {
+              "title": "MIN Lunch buffet Täytettyjä paprikoita, sitruunakastiketta ja jasmineriisiä",
+              "price": "",
+              "diets": [
+                "G",
+                "M"
+              ]
+            },
+            {
+              "title": "MIN Lunch buffet Jauhelihapihvejä, sinappi- kermakastiketta ja perunamuusia",
+              "price": "14,00 €",
+              "diets": [
+                "G",
+                "L"
+              ]
+            },
+            {
+              "title": "MIN Sweet",
+              "price": "",
+              "diets": [
+                "G"
+              ]
+            }
+          ]
         },
         "wed": {
           "day_key": "wed",
@@ -1732,36 +1776,7 @@
           "day_en": "Wednesday",
           "short_fi": "Ke",
           "short_en": "Wed",
-          "dishes": [
-            {
-              "title": "MIN Chef: Broileri bowl jasmiiniriisillä ja kasviksilla",
-              "price": "14,00 €",
-              "diets": [
-                "M"
-              ]
-            },
-            {
-              "title": "MIN Chef: Tofu bowl jasmiiniriisillä ja kasviksilla",
-              "price": "14,00 €",
-              "diets": [
-                "G",
-                "M"
-              ]
-            },
-            {
-              "title": "MIN Lunch buffet Perinteinen joululounas",
-              "price": "",
-              "diets": []
-            },
-            {
-              "title": "MIN Sweet",
-              "price": "",
-              "diets": [
-                "G",
-                "L"
-              ]
-            }
-          ]
+          "dishes": []
         },
         "thu": {
           "day_key": "thu",
@@ -1885,42 +1900,7 @@
           "day_en": "Monday",
           "short_fi": "Ma",
           "short_en": "Mon",
-          "dishes": [
-            {
-              "title": "Kermainen pinaattikeitto (l) ja keitettyä kananmunaa (g,m)",
-              "diets": [
-                "G",
-                "L",
-                "M"
-              ]
-            },
-            {
-              "title": "Sienipihvit ja pikkelöityä metsäsienisalaattia (g,m)",
-              "diets": [
-                "G",
-                "M"
-              ]
-            },
-            {
-              "title": "Uunikirjolohi ja tilli-gremolata (g,m)",
-              "diets": [
-                "G",
-                "M"
-              ]
-            },
-            {
-              "title": "Lihapullat, rosmariini-Dijon-kermakastike (l, sis. sinappi)",
-              "diets": []
-            },
-            {
-              "title": "Perunaa (g,m,v) / Riisiä (g,m,v)",
-              "diets": [
-                "G",
-                "M",
-                "VE"
-              ]
-            }
-          ]
+          "dishes": []
         },
         "tue": {
           "day_key": "tue",
@@ -1928,34 +1908,7 @@
           "day_en": "Tuesday",
           "short_fi": "Ti",
           "short_en": "Tue",
-          "dishes": [
-            {
-              "title": "Trinidadin maissikeitto (g,m,v, sis. kookos, selleri)",
-              "diets": []
-            },
-            {
-              "title": "Rapeaa Tajín-maustettua tofua ja inkivääri-lime-bataattia (g,m,v, sis. soija)",
-              "diets": [
-                "KASVIS"
-              ]
-            },
-            {
-              "title": "Jerk kanaa (g,m, sis. soija) (Suomi)",
-              "diets": []
-            },
-            {
-              "title": "Paneroitu porsaanleike ja Bajan maustevoi (l, sis. sinapinsiemenet)",
-              "diets": []
-            },
-            {
-              "title": "Maustettua lohkoperunaa (g,m,v) / Riisiä (g,m,v)",
-              "diets": [
-                "G",
-                "M",
-                "VE"
-              ]
-            }
-          ]
+          "dishes": []
         },
         "wed": {
           "day_key": "wed",
@@ -1963,41 +1916,7 @@
           "day_en": "Wednesday",
           "short_fi": "Ke",
           "short_en": "Wed",
-          "dishes": [
-            {
-              "title": "Salvia-talvikurpitsakeitto (g,l)",
-              "diets": [
-                "G",
-                "L"
-              ]
-            },
-            {
-              "title": "Pecorino-viikunaravioli ja rucola-päärynävoita (l, sis. omena)",
-              "diets": []
-            },
-            {
-              "title": "Prandian kalkkunamureke, salottisipulikastiketta (g,l, sis selleri)",
-              "diets": [
-                "G",
-                "L"
-              ]
-            },
-            {
-              "title": "Porsasta Italian talviyrtteillä + viherpippuria, sinappia (g,m)",
-              "diets": [
-                "G",
-                "M"
-              ]
-            },
-            {
-              "title": "Oliiviöljyperunaa (g,m,v) / Yrttiriisiä (g,m,v)",
-              "diets": [
-                "G",
-                "M",
-                "VE"
-              ]
-            }
-          ]
+          "dishes": []
         },
         "thu": {
           "day_key": "thu",
