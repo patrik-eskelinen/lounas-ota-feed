@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "generated_at": "2026-12-14T23:08:31.072396+03:00",
-    "generated_at_readable": "14.12.2026 23:08",
+    "generated_at": "2026-12-15T06:57:53.591921+03:00",
+    "generated_at_readable": "15.12.2026 06:57",
     "restaurant_count": 6,
     "area": "Otaniemi / Espoo",
     "version": "1.0.0"
@@ -1403,7 +1403,39 @@
           "day_en": "Monday",
           "short_fi": "Ma",
           "short_en": "Mon",
-          "dishes": []
+          "dishes": [
+            {
+              "title": "MIN Veggie soup Pinaattikeittoa ja Lohkottuja kananmunia",
+              "price": "",
+              "diets": [
+                "G",
+                "L"
+              ]
+            },
+            {
+              "title": "MIN Lunch buffet Halloumi-kasvispaistosta, tummaa riisiä ja persilja-jogurttikastiketta.",
+              "price": "14,00 €",
+              "diets": [
+                "G"
+              ]
+            },
+            {
+              "title": "MIN Lunch buffet Tomaatissa ja punaviinissä haudutettua porsaanposkea ja paahdettuja pikkuperunoita.",
+              "price": "",
+              "diets": [
+                "G",
+                "M"
+              ]
+            },
+            {
+              "title": "MIN Sweet",
+              "price": "",
+              "diets": [
+                "G",
+                "L"
+              ]
+            }
+          ]
         },
         "tue": {
           "day_key": "tue",
@@ -1411,48 +1443,7 @@
           "day_en": "Tuesday",
           "short_fi": "Ti",
           "short_en": "Tue",
-          "dishes": [
-            {
-              "title": "MIN Chef: Juustoista savuriistapastaa",
-              "price": "14,00 €",
-              "diets": [
-                "L"
-              ]
-            },
-            {
-              "title": "MIN Chef Broilerin perhosleikettä, sienikastiketta, uunijuureksia ja ranskalaisia.",
-              "price": "14,00 €",
-              "diets": [
-                "G",
-                "L"
-              ]
-            },
-            {
-              "title": "MIN Veggie soup Bataattisosekeittoa",
-              "price": "",
-              "diets": [
-                "G",
-                "L"
-              ]
-            },
-            {
-              "title": "MIN Lunch buffet Palak paneer juusto currya ja basmatiriisiä.",
-              "price": "14,00 €",
-              "diets": []
-            },
-            {
-              "title": "MIN Lunch buffet Paneroitua kampelaleikettä, perunamuusia ja sitruunamajoneesia.",
-              "price": "",
-              "diets": [
-                "L"
-              ]
-            },
-            {
-              "title": "MIN Sweet",
-              "price": "",
-              "diets": []
-            }
-          ]
+          "dishes": []
         },
         "wed": {
           "day_key": "wed",
