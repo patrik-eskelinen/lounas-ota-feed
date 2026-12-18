@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "generated_at": "2026-12-17T17:32:41.551838+03:00",
-    "generated_at_readable": "17.12.2026 17:32",
+    "generated_at": "2026-12-18T13:08:41.880407+03:00",
+    "generated_at_readable": "18.12.2026 13:08",
     "restaurant_count": 6,
     "area": "Otaniemi / Espoo",
     "version": "1.0.0"
@@ -907,20 +907,28 @@
               ]
             },
             {
-              "title": "Punaviinissä haudutettua naudan hanger steakia (M+G+VS) perunamuusi (L+G)",
+              "title": "Punaviinissä haudutettua naudan hanger steakia (M+G+VS) rosmariiniperunat (VE+G)",
               "diets": [
                 "G",
-                "L",
                 "M",
+                "VE",
                 "VS"
               ]
             },
             {
-              "title": "Mehevää kanan paistileikettä savupaprikakastikkeessa (L+G) basmatiriisi (VE+G)",
+              "title": "Talon Shepherd’s Pie (L+G+VS)",
               "diets": [
                 "G",
                 "L",
-                "VE"
+                "VS"
+              ]
+            },
+            {
+              "title": "Kermainen valkoviini-graavilohipasta (L) parmesaani (VL+G)",
+              "diets": [
+                "G",
+                "L",
+                "VL"
               ]
             },
             {
@@ -951,20 +959,28 @@
               ]
             },
             {
-              "title": "Slow-cooked beef hanger steak in red wine (M+G+VS) mashed potatoes (L+G)",
+              "title": "Slow-cooked beef hanger steak in red wine (M+G+VS) rosemary potatoes (VE+G)",
               "diets": [
                 "G",
-                "L",
                 "M",
+                "VE",
                 "VS"
               ]
             },
             {
-              "title": "Juicy chicken thighs in smoked paprika sauce (L+G) basmati rice (VE+G)",
+              "title": "House Shepherd’s Pie (L+G+VS)",
               "diets": [
                 "G",
                 "L",
-                "VE"
+                "VS"
+              ]
+            },
+            {
+              "title": "Creamy white wine and gravlax pasta (L) Parmesan (VL+G)",
+              "diets": [
+                "G",
+                "L",
+                "VL"
               ]
             },
             {
@@ -1324,14 +1340,6 @@
               ]
             },
             {
-              "title": "Fetapiirakka - Pumpkin Spice",
-              "diets": [
-                "A",
-                "ILM",
-                "VL"
-              ]
-            },
-            {
               "title": "Briossi BRG Spicy kebab",
               "diets": [
                 "A",
@@ -1347,10 +1355,16 @@
               ]
             },
             {
-              "title": "Café de Paris -maustevoita",
+              "title": "Vege burger",
+              "diets": []
+            },
+            {
+              "title": "Kana Burger",
+              "diets": []
+            },
+            {
+              "title": "Persiljavoita L,VS",
               "diets": [
-                "A",
-                "G",
                 "L",
                 "VS"
               ]
@@ -1547,7 +1561,51 @@
           "day_en": "Thursday",
           "short_fi": "To",
           "short_en": "Thu",
-          "dishes": []
+          "dishes": [
+            {
+              "title": "MIN Chef: Shawarma-kanaa, lavash leipää, basmatiriisiä, ranskanperunoita, hummusta ja jogurtti-tahinikastiketta",
+              "price": "14,00 €",
+              "diets": [
+                "L"
+              ]
+            },
+            {
+              "title": "MIN Chef Thai green curry tofulla ja basmatiriisiä",
+              "price": "14,00 €",
+              "diets": [
+                "G",
+                "M"
+              ]
+            },
+            {
+              "title": "MIN Veggie soup Paahdettua paprikakeittoa",
+              "price": "",
+              "diets": [
+                "G",
+                "L"
+              ]
+            },
+            {
+              "title": "MIN Lunch buffet Perunafalafeleja, kurkumariisiä ja limejogurttia",
+              "price": "14,00 €",
+              "diets": [
+                "G",
+                "M"
+              ]
+            },
+            {
+              "title": "MIN Lunch buffet Cajun jauhelihapataa ja mac and cheese paistosta.",
+              "price": "",
+              "diets": [
+                "VL"
+              ]
+            },
+            {
+              "title": "MIN Sweet",
+              "price": "",
+              "diets": []
+            }
+          ]
         },
         "fri": {
           "day_key": "fri",
@@ -1555,52 +1613,7 @@
           "day_en": "Friday",
           "short_fi": "Pe",
           "short_en": "Fri",
-          "dishes": [
-            {
-              "title": "MIN Chef: Bacon burger ja maalaisranskalaisia",
-              "price": "14,00 €",
-              "diets": [
-                "M"
-              ]
-            },
-            {
-              "title": "MIN Chef: Kikherneburgeria ja maalaisranskalaisia",
-              "price": "14,00 €",
-              "diets": [
-                "M"
-              ]
-            },
-            {
-              "title": "MIN Veggie soup Purjo-perunasosekeittoa",
-              "price": "",
-              "diets": [
-                "G",
-                "L"
-              ]
-            },
-            {
-              "title": "MIN Lunch buffet Wokattuja kasviksia ja quornia, jasmineriisiä sekä sweetchilikastiketta.",
-              "price": "14,00 €",
-              "diets": [
-                "G",
-                "M"
-              ]
-            },
-            {
-              "title": "MIN Lunch buffet Paneroitu porsaanleike, mausteisia perunoita ja choronmajoneesia.",
-              "price": "",
-              "diets": [
-                "M"
-              ]
-            },
-            {
-              "title": "MIN Sweet",
-              "price": "",
-              "diets": [
-                "L"
-              ]
-            }
-          ]
+          "dishes": []
         }
       }
     },
@@ -1626,43 +1639,7 @@
           "day_en": "Monday",
           "short_fi": "Ma",
           "short_en": "Mon",
-          "dishes": [
-            {
-              "title": "Jauheliha-kaalikeitto (g,m) (nauta Suomi)",
-              "diets": [
-                "G",
-                "M"
-              ]
-            },
-            {
-              "title": "Vuohenjuusto-gnocchi ja basilika-pistou (l)",
-              "diets": [
-                "L"
-              ]
-            },
-            {
-              "title": "Uunilohta, haudutettua purjoa (g,l)",
-              "diets": [
-                "G",
-                "L"
-              ]
-            },
-            {
-              "title": "Pekoni-mallaslihapullat luumu-inkiväärikastikkeella (m)",
-              "diets": [
-                "M"
-              ]
-            },
-            {
-              "title": "Voiperunat (g,l) / Riisi (g,m,v)",
-              "diets": [
-                "G",
-                "L",
-                "M",
-                "VE"
-              ]
-            }
-          ]
+          "dishes": []
         },
         "tue": {
           "day_key": "tue",
@@ -1670,41 +1647,7 @@
           "day_en": "Tuesday",
           "short_fi": "Ti",
           "short_en": "Tue",
-          "dishes": [
-            {
-              "title": "Sipulikeitto (keitetty kasvisliemeen) (g,l) ja krutonkeja (l)",
-              "diets": [
-                "G",
-                "KASVIS",
-                "L"
-              ]
-            },
-            {
-              "title": "Marinoitua, paahdettua tofua ja kasviksia ja yrttikastiketta (g,m,v, sis. soija)",
-              "diets": [
-                "KASVIS"
-              ]
-            },
-            {
-              "title": "Kanaa \"coq au vin\" (g,l, sis. sieni)",
-              "diets": []
-            },
-            {
-              "title": "Hitaasti paahdettua rosmariiniporsasta (g,m, sis sinappi)",
-              "diets": [
-                "G",
-                "M"
-              ]
-            },
-            {
-              "title": "Perunaa (g,m,v) / Riisi (g,m,v)",
-              "diets": [
-                "G",
-                "M",
-                "VE"
-              ]
-            }
-          ]
+          "dishes": []
         },
         "wed": {
           "day_key": "wed",
@@ -1712,16 +1655,7 @@
           "day_en": "Wednesday",
           "short_fi": "Ke",
           "short_en": "Wed",
-          "dishes": [
-            {
-              "title": "Joululounas",
-              "diets": []
-            },
-            {
-              "title": "Perinteinen joulupöytä",
-              "diets": []
-            }
-          ]
+          "dishes": []
         },
         "thu": {
           "day_key": "thu",
@@ -1729,53 +1663,7 @@
           "day_en": "Thursday",
           "short_fi": "To",
           "short_en": "Thu",
-          "dishes": [
-            {
-              "title": "Hernekeitto (g,m) ja kasvishernekeitto (g,m,v)",
-              "diets": [
-                "G",
-                "KASVIS",
-                "M",
-                "VE"
-              ]
-            },
-            {
-              "title": "Pannukakkua, hillolla ja kermavaahdolla (l)",
-              "diets": [
-                "L"
-              ]
-            },
-            {
-              "title": "Linssi-kasvispyörykät, paahdettua paprikaa ja kesäkurpitsaa (g,m,v)",
-              "diets": [
-                "G",
-                "KASVIS",
-                "M",
-                "VE"
-              ]
-            },
-            {
-              "title": "Paahdettua kanaa, marinoitua aurinkokuivattua tomaattia ja oliiveja (g,m)",
-              "diets": [
-                "G",
-                "M"
-              ]
-            },
-            {
-              "title": "Valkosipuli-yrttivoilla täytetty lammaspihvi (l) (nauta ja lammas)",
-              "diets": [
-                "L"
-              ]
-            },
-            {
-              "title": "Yrttiperunat (g,m,v) / Riisi (g,m,v)",
-              "diets": [
-                "G",
-                "M",
-                "VE"
-              ]
-            }
-          ]
+          "dishes": []
         },
         "fri": {
           "day_key": "fri",
@@ -1783,43 +1671,7 @@
           "day_en": "Friday",
           "short_fi": "Pe",
           "short_en": "Fri",
-          "dishes": [
-            {
-              "title": "Kermainen kukkakaalikeitto (l) (g,l)",
-              "diets": [
-                "G",
-                "L"
-              ]
-            },
-            {
-              "title": "Butter Halloumi Curry – intialainen halloumicurry kermaisessa voikastikkeessa (g,m)",
-              "diets": [
-                "G",
-                "M"
-              ]
-            },
-            {
-              "title": "Paneroitu kanaleike, valkosipuli-inkivääri-tomaatti –maustevoi (l)",
-              "diets": [
-                "L"
-              ]
-            },
-            {
-              "title": "Sri Lankan tulista Black curry -porsasta (g,m)",
-              "diets": [
-                "G",
-                "M"
-              ]
-            },
-            {
-              "title": "Riisi (g,m,v) / Perunaa (g,m,v)",
-              "diets": [
-                "G",
-                "M",
-                "VE"
-              ]
-            }
-          ]
+          "dishes": []
         }
       }
     }
