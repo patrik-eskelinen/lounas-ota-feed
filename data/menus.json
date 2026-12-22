@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "generated_at": "2026-12-21T20:04:54.551046+03:00",
-    "generated_at_readable": "21.12.2026 20:04",
+    "generated_at": "2026-12-22T13:53:17.471298+03:00",
+    "generated_at_readable": "22.12.2026 13:53",
     "restaurant_count": 6,
     "area": "Otaniemi / Espoo",
     "version": "1.0.0"
@@ -503,12 +503,8 @@
           "short_en": "Tue",
           "dishes": [
             {
-              "title": "Puutarhurin juuressosekeittoa",
-              "diets": [
-                "*",
-                "A",
-                "L"
-              ]
+              "title": "LOUNAS TARJOLLA 11:00-13:00",
+              "diets": []
             },
             {
               "title": "Mausteista härkis-bataattipeltiä, pikkelöityä punasipulia ja nachoja",
@@ -573,6 +569,13 @@
                 "L",
                 "M"
               ]
+            },
+            {
+              "title": "Jäätelöbuffe L,G",
+              "diets": [
+                "G",
+                "L"
+              ]
             }
           ]
         },
@@ -584,29 +587,17 @@
           "short_en": "Wed",
           "dishes": [
             {
-              "title": "Pinaattikeittoa",
-              "diets": [
-                "*",
-                "A",
-                "ILM",
-                "L"
-              ]
+              "title": "Lounas tarjolla 11:00-13:00",
+              "diets": []
             },
             {
-              "title": "Keitetty kananmuna",
+              "title": "Pasta Buffe",
+              "diets": []
+            },
+            {
+              "title": "SoijaBolognese L,M,G,Veg ,VS",
               "diets": [
-                "A",
                 "G",
-                "ILM",
-                "L",
-                "M"
-              ]
-            },
-            {
-              "title": "Paistettua tofua ja srirachamajoneesia",
-              "diets": [
-                "A",
-                "ILM",
                 "L",
                 "M",
                 "VE",
@@ -614,21 +605,8 @@
               ]
             },
             {
-              "title": "Riisiä ja kotimaista kauraa",
+              "title": "Jauheliha bolognaise L,M,G,VS",
               "diets": [
-                "*",
-                "A",
-                "G",
-                "L",
-                "M",
-                "VE"
-              ]
-            },
-            {
-              "title": "Broileri-katkarapupaellaa",
-              "diets": [
-                "*",
-                "A",
                 "G",
                 "L",
                 "M",
@@ -636,9 +614,8 @@
               ]
             },
             {
-              "title": "Aiolia",
+              "title": "Tonnikala-oliivikastike L,M,G,VS",
               "diets": [
-                "A",
                 "G",
                 "L",
                 "M",
@@ -646,48 +623,28 @@
               ]
             },
             {
-              "title": "Meidän keittiön lihamureketta",
-              "diets": [
-                "A",
-                "L",
-                "M"
-              ]
+              "title": "Penne,Rummo ja Spagetti",
+              "diets": []
             },
             {
-              "title": "Metsäsienikastiketta",
+              "title": "Juustoraastetta L,G",
               "diets": [
-                "*",
-                "A",
                 "G",
-                "ILM",
                 "L"
               ]
             },
             {
-              "title": "Paahdettuja perunoita",
+              "title": "Paahdettuja kirsikkatomaatteja L,M,G,Veg",
               "diets": [
                 "G",
-                "ILM",
                 "L",
                 "M",
                 "VE"
               ]
             },
             {
-              "title": "Omenapiirakkaa",
-              "diets": [
-                "A",
-                "L",
-                "M"
-              ]
-            },
-            {
-              "title": "Vaniljakastiketta",
-              "diets": [
-                "A",
-                "G",
-                "L"
-              ]
+              "title": "Jäätelöbuffe",
+              "diets": []
             }
           ]
         },
@@ -731,33 +688,25 @@
           "day_en": "Monday",
           "short_fi": "Ma",
           "short_en": "Mon",
-          "dishes": []
-        },
-        "tue": {
-          "day_key": "tue",
-          "day_fi": "Tiistai",
-          "day_en": "Tuesday",
-          "short_fi": "Ti",
-          "short_en": "Tue",
           "dishes": [
             {
-              "title": "MIN Veggie soup Kookos-bataattisosekeittoa",
+              "title": "MIN Veggie soup Porkkanasosekeittoa",
               "price": "",
               "diets": [
                 "G",
-                "M"
+                "L"
               ]
             },
             {
-              "title": "MIN Lunch buffet Massaman tofu-kasviscurrya ja jasmiiniriisiä",
+              "title": "MIN Lunch buffet Soijapyöryköitä tomaattikastikkeessa ja Annan perunoita",
               "price": "14,00 €",
               "diets": [
                 "G",
-                "M"
+                "L"
               ]
             },
             {
-              "title": "MIN Lunch buffet Paahdettua kirjolohta, perunamuusia ja kermaviili-tillikastiketta",
+              "title": "MIN Lunch buffet Kievin kanaa, basmatiriisiä ja remoulademajoneesia",
               "price": "",
               "diets": [
                 "G",
@@ -768,10 +717,19 @@
               "title": "MIN Sweet",
               "price": "",
               "diets": [
-                "M"
+                "G",
+                "L"
               ]
             }
           ]
+        },
+        "tue": {
+          "day_key": "tue",
+          "day_fi": "Tiistai",
+          "day_en": "Tuesday",
+          "short_fi": "Ti",
+          "short_en": "Tue",
+          "dishes": []
         },
         "wed": {
           "day_key": "wed",
