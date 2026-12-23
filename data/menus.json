@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "generated_at": "2026-12-23T14:00:37.469609+03:00",
-    "generated_at_readable": "23.12.2026 14:00",
+    "generated_at": "2026-12-23T18:05:37.144441+03:00",
+    "generated_at_readable": "23.12.2026 18:05",
     "restaurant_count": 6,
     "area": "Otaniemi / Espoo",
     "version": "1.0.0"
@@ -32,34 +32,39 @@
           "short_en": "Mon",
           "dishes": [
             {
-              "title": "Sesame sticky tofu G, M, SO, VS",
+              "title": "Vegan kebab with fries M, VS *",
               "diets": [
-                "KASVIS",
+                "*",
+                "M",
+                "VE",
                 "VS"
               ]
             },
             {
-              "title": "Cajun pasta casserole with beef minced meat L, VS *",
+              "title": "Lasagna with beef minced meat L, KA, VS *",
               "diets": [
                 "*",
+                "KA",
                 "L",
                 "VS"
               ]
             },
             {
-              "title": "Spinach soup with organic eggs G, L, KA",
-              "diets": []
-            },
-            {
-              "title": "Salmon salad G, M, KA",
+              "title": "Black root pure soup G, L",
               "diets": [
                 "G",
-                "KA",
-                "M"
+                "L"
               ]
             },
             {
-              "title": "Berry quark G, L *",
+              "title": "Goat cheese salad G, VL",
+              "diets": [
+                "G",
+                "VL"
+              ]
+            },
+            {
+              "title": "Chocolate mousse G, L *",
               "diets": [
                 "*",
                 "G",
@@ -76,38 +81,37 @@
           "short_en": "Tue",
           "dishes": [
             {
-              "title": "Chickpea & spinach curry G, M, VS",
+              "title": "Vegetarian filled sweet peppers G, L *",
               "diets": [
+                "*",
                 "G",
-                "M",
-                "VS"
-              ]
-            },
-            {
-              "title": "Overnight braised pork neck with BBQ sauce G, M, VS",
-              "diets": [
-                "G",
-                "M",
-                "VS"
-              ]
-            },
-            {
-              "title": "Creamy salmon soup G, L",
-              "diets": [
-                "G",
+                "KASVIS",
                 "L"
               ]
             },
             {
-              "title": "Chicken caesar salad L, KA, VS",
+              "title": "Deep fried white fish with remoulade sauce *",
               "diets": [
-                "KA",
-                "L",
+                "*"
+              ]
+            },
+            {
+              "title": "Thai style chicken soup G, M, VS",
+              "diets": [
+                "G",
+                "M",
                 "VS"
               ]
             },
             {
-              "title": "Stripe cake L, KA *",
+              "title": "Prosciutto salad G, M",
+              "diets": [
+                "G",
+                "M"
+              ]
+            },
+            {
+              "title": "Rhubarb bake with vanilla sauce L, KA *",
               "diets": [
                 "*",
                 "KA",
@@ -124,40 +128,41 @@
           "short_en": "Wed",
           "dishes": [
             {
-              "title": "Homemade broccoli & cheddar patties with creme fraiche sauce G, L *",
+              "title": "Organic tofu with tandoor sauce G, M, SO, VS *",
               "diets": [
                 "*",
+                "KASVIS",
+                "VS"
+              ]
+            },
+            {
+              "title": "BBQ pulled pork G, M, SO, VS *",
+              "diets": [
+                "*",
+                "VS"
+              ]
+            },
+            {
+              "title": "Creamy vegetable pure soup G, L",
+              "diets": [
                 "G",
                 "L"
               ]
             },
             {
-              "title": "Homemade chicken balls with Thai style curry M, KA, VS *",
+              "title": "Chicken caesar salad L, KA, VS",
               "diets": [
-                "*",
                 "KA",
-                "M",
+                "L",
                 "VS"
               ]
             },
             {
-              "title": "Carrot & coconut cream pure soup G, M",
+              "title": "Sweet pie L, KA *",
               "diets": [
-                "G",
-                "M"
-              ]
-            },
-            {
-              "title": "Cheese salad G, VL",
-              "diets": [
-                "G",
-                "VL"
-              ]
-            },
-            {
-              "title": "Christmas dessert buffet *",
-              "diets": [
-                "*"
+                "*",
+                "KA",
+                "L"
               ]
             }
           ]
@@ -170,8 +175,47 @@
           "short_en": "Thu",
           "dishes": [
             {
-              "title": "MERRY CHRISTMAS – WE ARE ALSO OPEN NEXT WEEK!",
-              "diets": []
+              "title": "Spicy organic lentil stew G, M, VS",
+              "diets": [
+                "G",
+                "M",
+                "VS"
+              ]
+            },
+            {
+              "title": "Pollo limonello – chicken pasta with lemon L, VS *",
+              "diets": [
+                "*",
+                "L",
+                "VS"
+              ]
+            },
+            {
+              "title": "Organic peasoup with pork and bacon G, M",
+              "diets": [
+                "G",
+                "M"
+              ]
+            },
+            {
+              "title": "Organic peasoup with carrots and organic tofu G, M, SO",
+              "diets": [
+                "KASVIS"
+              ]
+            },
+            {
+              "title": "Greek salad G",
+              "diets": [
+                "G"
+              ]
+            },
+            {
+              "title": "Organic pancakes, jam & whipped cream L, KA *",
+              "diets": [
+                "*",
+                "KA",
+                "L"
+              ]
             }
           ]
         },
@@ -213,34 +257,7 @@
           "day_en": "Monday",
           "short_fi": "Ma",
           "short_en": "Mon",
-          "dishes": [
-            {
-              "title": "Luomukikherne stroganofia G, L, VS, PA*",
-              "diets": []
-            },
-            {
-              "title": "Kanaa salviakastikkeessa G, L*",
-              "diets": []
-            },
-            {
-              "title": "Lohikeittoa G, L",
-              "diets": [
-                "G",
-                "L"
-              ]
-            },
-            {
-              "title": "Prosciuttosalaatti G, L",
-              "diets": [
-                "G",
-                "L"
-              ]
-            },
-            {
-              "title": "Päivän jälkiruoka*",
-              "diets": []
-            }
-          ]
+          "dishes": []
         },
         "tue": {
           "day_key": "tue",
@@ -248,39 +265,7 @@
           "day_en": "Tuesday",
           "short_fi": "Ti",
           "short_en": "Tue",
-          "dishes": [
-            {
-              "title": "Luomulinssimuhennosta G, M, VS, PA",
-              "diets": [
-                "G",
-                "M",
-                "PA",
-                "VS"
-              ]
-            },
-            {
-              "title": "Porsaanulkofilettä ja kermaperunoita G, L*",
-              "diets": []
-            },
-            {
-              "title": "Kasvissosekeittoa G, L*",
-              "diets": [
-                "KASVIS"
-              ]
-            },
-            {
-              "title": "Tonnikalasalaatti G, L, KA",
-              "diets": [
-                "G",
-                "KA",
-                "L"
-              ]
-            },
-            {
-              "title": "Päivän jälkiruoka*",
-              "diets": []
-            }
-          ]
+          "dishes": []
         },
         "wed": {
           "day_key": "wed",
@@ -288,42 +273,7 @@
           "day_en": "Wednesday",
           "short_fi": "Ke",
           "short_en": "Wed",
-          "dishes": [
-            {
-              "title": "Kurpitsapaistosta G, L*",
-              "diets": []
-            },
-            {
-              "title": "Lasagnea L, KA, VS*",
-              "diets": []
-            },
-            {
-              "title": "Pekoni-koskenlaskijakeittoa G, L",
-              "diets": [
-                "G",
-                "L"
-              ]
-            },
-            {
-              "title": "Fetasalaatti G, L",
-              "diets": [
-                "G",
-                "L"
-              ]
-            },
-            {
-              "title": "Päivän jälkiruoka",
-              "diets": []
-            },
-            {
-              "title": "Hyvää joulua ja onnellista uutta vuotta!",
-              "diets": []
-            },
-            {
-              "title": "Toivottaa Novan tiimi",
-              "diets": []
-            }
-          ]
+          "dishes": []
         },
         "thu": {
           "day_key": "thu",
