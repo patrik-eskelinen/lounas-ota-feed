@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "generated_at": "2026-12-28T21:03:23.611232+03:00",
-    "generated_at_readable": "28.12.2026 21:03",
+    "generated_at": "2026-12-29T14:47:56.734378+03:00",
+    "generated_at_readable": "29.12.2026 14:47",
     "restaurant_count": 6,
     "area": "Otaniemi / Espoo",
     "version": "1.0.0"
@@ -801,12 +801,10 @@
           "short_en": "Tue",
           "dishes": [
             {
-              "title": "Punajuuri falafelpihvejä",
+              "title": "Kasvis-chavre pyöryköitä L,Veg",
               "diets": [
-                "G",
-                "ILM",
+                "KASVIS",
                 "L",
-                "M",
                 "VE"
               ]
             },
@@ -815,17 +813,6 @@
               "diets": [
                 "A",
                 "G",
-                "L",
-                "M",
-                "VE"
-              ]
-            },
-            {
-              "title": "Paahdettua perunaa",
-              "diets": [
-                "*",
-                "G",
-                "ILM",
                 "L",
                 "M",
                 "VE"
@@ -1079,35 +1066,30 @@
           "day_en": "Monday",
           "short_fi": "Ma",
           "short_en": "Mon",
-          "dishes": []
-        },
-        "tue": {
-          "day_key": "tue",
-          "day_fi": "Tiistai",
-          "day_en": "Tuesday",
-          "short_fi": "Ti",
-          "short_en": "Tue",
           "dishes": [
             {
-              "title": "MIN Veggie soup Kurpitsa-tyrnikeittoa",
+              "title": "MIN Veggie soup Inkivääri-porkkanasosekeittoa",
               "price": "",
-              "diets": [
-                "G",
-                "L"
-              ]
-            },
-            {
-              "title": "MIN Lunch buffet Kikherne-kukkakaalicurrya, basmatiriisiä ja korianteri-soijajogurttia.",
-              "price": "14,00 €",
               "diets": [
                 "G",
                 "M"
               ]
             },
             {
-              "title": "MIN Lunch buffet Kirjolohilasagnettea ja parmesanjuustoa",
+              "title": "MIN Lunch buffet Chili con mifua, paprikariisiä ja avocadokastiketta.",
+              "price": "14,00 €",
+              "diets": [
+                "G",
+                "L"
+              ]
+            },
+            {
+              "title": "MIN Lunch buffet Lihapyöryköitä, dijon-kermakastiketta ja paahdettua rosmariiniperunaa",
               "price": "",
-              "diets": []
+              "diets": [
+                "G",
+                "L"
+              ]
             },
             {
               "title": "MIN Sweet",
@@ -1118,6 +1100,14 @@
               ]
             }
           ]
+        },
+        "tue": {
+          "day_key": "tue",
+          "day_fi": "Tiistai",
+          "day_en": "Tuesday",
+          "short_fi": "Ti",
+          "short_en": "Tue",
+          "dishes": []
         },
         "wed": {
           "day_key": "wed",
