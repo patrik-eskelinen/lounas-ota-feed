@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "generated_at": "2026-12-29T18:55:06.962212+03:00",
-    "generated_at_readable": "29.12.2026 18:55",
+    "generated_at": "2026-12-30T14:23:48.376336+03:00",
+    "generated_at_readable": "30.12.2026 14:23",
     "restaurant_count": 6,
     "area": "Otaniemi / Espoo",
     "version": "1.0.0"
@@ -885,13 +885,9 @@
               ]
             },
             {
-              "title": "Rapeaa siemenpaneroitua kalaa",
+              "title": "Rapeaa seitiä L",
               "diets": [
-                "*",
-                "A",
-                "ILM",
-                "L",
-                "M"
+                "L"
               ]
             },
             {
@@ -905,11 +901,16 @@
               ]
             },
             {
-              "title": "Rapeaa kanaa korealaisittain - Chicken Gochujang",
+              "title": "Paneroitua broileria L,G",
               "diets": [
-                "A",
-                "L",
-                "M"
+                "G",
+                "L"
+              ]
+            },
+            {
+              "title": "Kievin kanaa L",
+              "diets": [
+                "L"
               ]
             },
             {
@@ -1107,25 +1108,17 @@
           "day_en": "Tuesday",
           "short_fi": "Ti",
           "short_en": "Tue",
-          "dishes": []
-        },
-        "wed": {
-          "day_key": "wed",
-          "day_fi": "Keskiviikko",
-          "day_en": "Wednesday",
-          "short_fi": "Ke",
-          "short_en": "Wed",
           "dishes": [
             {
-              "title": "MIN Veggie soup Bataattisosekeittoa",
+              "title": "MIN Veggie soup Kurpitsa-tyrnikeittoa",
               "price": "",
               "diets": [
                 "G",
-                "L"
+                "M"
               ]
             },
             {
-              "title": "MIN Lunch buffet Shepher's pie soijasta ja kasviksista",
+              "title": "MIN Lunch buffet Kikherne-kukkakaalicurrya, basmatiriisiä ja korianteri-soijajogurttia.",
               "price": "14,00 €",
               "diets": [
                 "G",
@@ -1133,9 +1126,17 @@
               ]
             },
             {
-              "title": "MIN Lunch buffet Marry me broilerinfilettä, pastaa ja parmesanjuustoa.",
+              "title": "MIN Lunch buffet Kirjolohilasagnettea ja parmesanjuustoa",
               "price": "",
               "diets": [
+                "VL"
+              ]
+            },
+            {
+              "title": "MIN Lunch buffet Lihapyöryköitä dijon-kermakastikkeessa",
+              "price": "14,00 €",
+              "diets": [
+                "G",
                 "L"
               ]
             },
@@ -1143,10 +1144,19 @@
               "title": "MIN Sweet",
               "price": "",
               "diets": [
-                "G"
+                "G",
+                "L"
               ]
             }
           ]
+        },
+        "wed": {
+          "day_key": "wed",
+          "day_fi": "Keskiviikko",
+          "day_en": "Wednesday",
+          "short_fi": "Ke",
+          "short_en": "Wed",
+          "dishes": []
         },
         "thu": {
           "day_key": "thu",
