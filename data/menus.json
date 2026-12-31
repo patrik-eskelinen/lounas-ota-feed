@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "generated_at": "2026-12-30T18:28:57.274333+03:00",
-    "generated_at_readable": "30.12.2026 18:28",
+    "generated_at": "2026-12-31T14:42:37.155669+03:00",
+    "generated_at_readable": "31.12.2026 14:42",
     "restaurant_count": 6,
     "area": "Otaniemi / Espoo",
     "version": "1.0.0"
@@ -30,48 +30,7 @@
           "day_en": "Monday",
           "short_fi": "Ma",
           "short_en": "Mon",
-          "dishes": [
-            {
-              "title": "Vegan kebab with fries M, VS *",
-              "diets": [
-                "*",
-                "M",
-                "VE",
-                "VS"
-              ]
-            },
-            {
-              "title": "Lasagna with beef minced meat L, KA, VS *",
-              "diets": [
-                "*",
-                "KA",
-                "L",
-                "VS"
-              ]
-            },
-            {
-              "title": "Black root pure soup G, L",
-              "diets": [
-                "G",
-                "L"
-              ]
-            },
-            {
-              "title": "Goat cheese salad G, VL",
-              "diets": [
-                "G",
-                "VL"
-              ]
-            },
-            {
-              "title": "Chocolate mousse G, L *",
-              "diets": [
-                "*",
-                "G",
-                "L"
-              ]
-            }
-          ]
+          "dishes": []
         },
         "tue": {
           "day_key": "tue",
@@ -79,46 +38,7 @@
           "day_en": "Tuesday",
           "short_fi": "Ti",
           "short_en": "Tue",
-          "dishes": [
-            {
-              "title": "Vegetarian filled sweet peppers G, L *",
-              "diets": [
-                "*",
-                "G",
-                "KASVIS",
-                "L"
-              ]
-            },
-            {
-              "title": "Deep fried white fish with remoulade sauce *",
-              "diets": [
-                "*"
-              ]
-            },
-            {
-              "title": "Thai style chicken soup G, M, VS",
-              "diets": [
-                "G",
-                "M",
-                "VS"
-              ]
-            },
-            {
-              "title": "Prosciutto salad G, M",
-              "diets": [
-                "G",
-                "M"
-              ]
-            },
-            {
-              "title": "Rhubarb bake with vanilla sauce L, KA *",
-              "diets": [
-                "*",
-                "KA",
-                "L"
-              ]
-            }
-          ]
+          "dishes": []
         },
         "wed": {
           "day_key": "wed",
@@ -126,46 +46,7 @@
           "day_en": "Wednesday",
           "short_fi": "Ke",
           "short_en": "Wed",
-          "dishes": [
-            {
-              "title": "Organic tofu with tandoor sauce G, M, SO, VS *",
-              "diets": [
-                "*",
-                "KASVIS",
-                "VS"
-              ]
-            },
-            {
-              "title": "BBQ pulled pork G, M, SO, VS *",
-              "diets": [
-                "*",
-                "VS"
-              ]
-            },
-            {
-              "title": "Creamy vegetable pure soup G, L",
-              "diets": [
-                "G",
-                "L"
-              ]
-            },
-            {
-              "title": "Chicken caesar salad L, KA, VS",
-              "diets": [
-                "KA",
-                "L",
-                "VS"
-              ]
-            },
-            {
-              "title": "Sweet pie L, KA *",
-              "diets": [
-                "*",
-                "KA",
-                "L"
-              ]
-            }
-          ]
+          "dishes": []
         },
         "thu": {
           "day_key": "thu",
@@ -173,51 +54,7 @@
           "day_en": "Thursday",
           "short_fi": "To",
           "short_en": "Thu",
-          "dishes": [
-            {
-              "title": "Spicy organic lentil stew G, M, VS",
-              "diets": [
-                "G",
-                "M",
-                "VS"
-              ]
-            },
-            {
-              "title": "Pollo limonello – chicken pasta with lemon L, VS *",
-              "diets": [
-                "*",
-                "L",
-                "VS"
-              ]
-            },
-            {
-              "title": "Organic peasoup with pork and bacon G, M",
-              "diets": [
-                "G",
-                "M"
-              ]
-            },
-            {
-              "title": "Organic peasoup with carrots and organic tofu G, M, SO",
-              "diets": [
-                "KASVIS"
-              ]
-            },
-            {
-              "title": "Greek salad G",
-              "diets": [
-                "G"
-              ]
-            },
-            {
-              "title": "Organic pancakes, jam & whipped cream L, KA *",
-              "diets": [
-                "*",
-                "KA",
-                "L"
-              ]
-            }
-          ]
+          "dishes": []
         },
         "fri": {
           "day_key": "fri",
@@ -225,12 +62,7 @@
           "day_en": "Friday",
           "short_fi": "Pe",
           "short_en": "Fri",
-          "dishes": [
-            {
-              "title": "MERRY CHRISTMAS – WE ARE ALSO OPEN NEXT WEEK!",
-              "diets": []
-            }
-          ]
+          "dishes": []
         }
       }
     },
@@ -992,15 +824,6 @@
               ]
             },
             {
-              "title": "Smetanassa haudutettua hapankaalia ja omenaa",
-              "diets": [
-                "A",
-                "G",
-                "ILM",
-                "L"
-              ]
-            },
-            {
               "title": "Perunamuusia",
               "diets": [
                 "A",
@@ -1015,15 +838,6 @@
                 "A",
                 "G",
                 "L"
-              ]
-            },
-            {
-              "title": "Satokauden kasviksia",
-              "diets": [
-                "G",
-                "L",
-                "M",
-                "VE"
               ]
             },
             {
@@ -1156,7 +970,38 @@
           "day_en": "Wednesday",
           "short_fi": "Ke",
           "short_en": "Wed",
-          "dishes": []
+          "dishes": [
+            {
+              "title": "MIN Veggie soup Bataattisosekeittoa",
+              "price": "",
+              "diets": [
+                "G",
+                "M"
+              ]
+            },
+            {
+              "title": "MIN Lunch buffet Shepher's pie soijasta ja kasviksista",
+              "price": "14,00 €",
+              "diets": [
+                "G",
+                "M"
+              ]
+            },
+            {
+              "title": "MIN Lunch buffet Marry me broilerinfilettä, pastaa ja parmesanjuustoa.",
+              "price": "",
+              "diets": [
+                "VL"
+              ]
+            },
+            {
+              "title": "MIN Sweet",
+              "price": "",
+              "diets": [
+                "G"
+              ]
+            }
+          ]
         },
         "thu": {
           "day_key": "thu",
@@ -1164,33 +1009,7 @@
           "day_en": "Thursday",
           "short_fi": "To",
           "short_en": "Thu",
-          "dishes": [
-            {
-              "title": "MIN Veggie soup Kevätsipuli-perunasosekeittoa",
-              "price": "",
-              "diets": [
-                "G",
-                "L"
-              ]
-            },
-            {
-              "title": "MIN Lunch buffet Halloumi-punajuurihampurilainen ja lohkoperunoita",
-              "price": "14,00 €",
-              "diets": []
-            },
-            {
-              "title": "MIN Lunch buffet Ranskankermalla ja pekonilla maustettua riistakäristystä, perunamuusia ja puolukkaa. Lisäksi paistettuja makkaroita.",
-              "price": "",
-              "diets": [
-                "G"
-              ]
-            },
-            {
-              "title": "MIN Sweet",
-              "price": "",
-              "diets": []
-            }
-          ]
+          "dishes": []
         },
         "fri": {
           "day_key": "fri",
