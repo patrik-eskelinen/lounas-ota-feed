@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "generated_at": "2026-12-31T14:42:37.155669+03:00",
-    "generated_at_readable": "31.12.2026 14:42",
+    "generated_at": "2026-12-31T18:37:43.970542+03:00",
+    "generated_at_readable": "31.12.2026 18:37",
     "restaurant_count": 6,
     "area": "Otaniemi / Espoo",
     "version": "1.0.0"
@@ -30,7 +30,46 @@
           "day_en": "Monday",
           "short_fi": "Ma",
           "short_en": "Mon",
-          "dishes": []
+          "dishes": [
+            {
+              "title": "Red curry with quorn G, M, KA, SO, VS *",
+              "diets": [
+                "*",
+                "VS"
+              ]
+            },
+            {
+              "title": "Tandor chicken G, L, VS *",
+              "diets": [
+                "*",
+                "G",
+                "L",
+                "VS"
+              ]
+            },
+            {
+              "title": "Creamy fish soup G, L",
+              "diets": [
+                "G",
+                "L"
+              ]
+            },
+            {
+              "title": "Goat cheese salad G, VL",
+              "diets": [
+                "G",
+                "VL"
+              ]
+            },
+            {
+              "title": "Berry quark G, L *",
+              "diets": [
+                "*",
+                "G",
+                "L"
+              ]
+            }
+          ]
         },
         "tue": {
           "day_key": "tue",
@@ -38,7 +77,49 @@
           "day_en": "Tuesday",
           "short_fi": "Ti",
           "short_en": "Tue",
-          "dishes": []
+          "dishes": [
+            {
+              "title": "Vegetarian lasagna L, KA, VS *",
+              "diets": [
+                "*",
+                "KA",
+                "KASVIS",
+                "L",
+                "VS"
+              ]
+            },
+            {
+              "title": "Meat & chicken balls with creamy pepper sauce L, KA, VS *",
+              "diets": [
+                "*",
+                "KA",
+                "L",
+                "VS"
+              ]
+            },
+            {
+              "title": "Carrot & ginger pure soup G, L",
+              "diets": [
+                "G",
+                "L"
+              ]
+            },
+            {
+              "title": "Antipasto salad with prosciutto G, M",
+              "diets": [
+                "G",
+                "M"
+              ]
+            },
+            {
+              "title": "Brownie L, KA *",
+              "diets": [
+                "*",
+                "KA",
+                "L"
+              ]
+            }
+          ]
         },
         "wed": {
           "day_key": "wed",
@@ -46,7 +127,12 @@
           "day_en": "Wednesday",
           "short_fi": "Ke",
           "short_en": "Wed",
-          "dishes": []
+          "dishes": [
+            {
+              "title": "HAPPY EPIPHANY!",
+              "diets": []
+            }
+          ]
         },
         "thu": {
           "day_key": "thu",
@@ -54,7 +140,53 @@
           "day_en": "Thursday",
           "short_fi": "To",
           "short_en": "Thu",
-          "dishes": []
+          "dishes": [
+            {
+              "title": "Indian style organic lentil stew G, M, VS & yogurt sauce G, L, VS",
+              "diets": [
+                "G",
+                "L",
+                "VS"
+              ]
+            },
+            {
+              "title": "Chicken legs G, M, PA, VS with yogurt sauce G, L, VS",
+              "diets": [
+                "G",
+                "L",
+                "VS"
+              ]
+            },
+            {
+              "title": "Organic peasoup with pork and bacon G, M",
+              "diets": [
+                "G",
+                "M"
+              ]
+            },
+            {
+              "title": "Organic peasoup with carrots and organic tofu G, M, SO",
+              "diets": [
+                "KASVIS"
+              ]
+            },
+            {
+              "title": "Tuna salad G, M, KA",
+              "diets": [
+                "G",
+                "KA",
+                "M"
+              ]
+            },
+            {
+              "title": "Organic pancake, jam & whipped cream L, KA *",
+              "diets": [
+                "*",
+                "KA",
+                "L"
+              ]
+            }
+          ]
         },
         "fri": {
           "day_key": "fri",
@@ -62,7 +194,42 @@
           "day_en": "Friday",
           "short_fi": "Pe",
           "short_en": "Fri",
-          "dishes": []
+          "dishes": [
+            {
+              "title": "Butter tofu G, L, SO, VS",
+              "diets": [
+                "KASVIS",
+                "VS"
+              ]
+            },
+            {
+              "title": "Pasta bolognese (G), M, VS",
+              "diets": [
+                "G",
+                "M",
+                "VS"
+              ]
+            },
+            {
+              "title": "Tomato & mascarpone cheese soup G, VS",
+              "diets": [
+                "G",
+                "VS"
+              ]
+            },
+            {
+              "title": "Chicken salad G, M, PÄ",
+              "diets": []
+            },
+            {
+              "title": "Banana cake L, KA *",
+              "diets": [
+                "*",
+                "KA",
+                "L"
+              ]
+            }
+          ]
         }
       }
     },
@@ -89,7 +256,38 @@
           "day_en": "Monday",
           "short_fi": "Ma",
           "short_en": "Mon",
-          "dishes": []
+          "dishes": [
+            {
+              "title": "Seitan kebab ja ranskalaisia M, VS, SO",
+              "diets": []
+            },
+            {
+              "title": "Kebabia ja ranskalaisia G, M, VS, SO",
+              "diets": []
+            },
+            {
+              "title": "Thaimaalaista kanakeittoa G, M, VS, PA",
+              "diets": [
+                "G",
+                "M",
+                "PA",
+                "VS"
+              ]
+            },
+            {
+              "title": "Briesalaatti G",
+              "diets": [
+                "G"
+              ]
+            },
+            {
+              "title": "Marjarahkaa G, L",
+              "diets": [
+                "G",
+                "L"
+              ]
+            }
+          ]
         },
         "tue": {
           "day_key": "tue",
@@ -97,7 +295,36 @@
           "day_en": "Tuesday",
           "short_fi": "Ti",
           "short_en": "Tue",
-          "dishes": []
+          "dishes": [
+            {
+              "title": "Luomutofu-ratatouille G, M, VS, PA, SO",
+              "diets": [
+                "KASVIS"
+              ]
+            },
+            {
+              "title": "Kermaista jauhelihakastiketta G, L, VS*",
+              "diets": []
+            },
+            {
+              "title": "Makkarakeittoa G, L",
+              "diets": [
+                "G",
+                "L"
+              ]
+            },
+            {
+              "title": "Kanasalaatti G, M",
+              "diets": [
+                "G",
+                "M"
+              ]
+            },
+            {
+              "title": "Sitruunakakkua L, KA*",
+              "diets": []
+            }
+          ]
         },
         "wed": {
           "day_key": "wed",
@@ -105,7 +332,12 @@
           "day_en": "Wednesday",
           "short_fi": "Ke",
           "short_en": "Wed",
-          "dishes": []
+          "dishes": [
+            {
+              "title": "Suljettu!",
+              "diets": []
+            }
+          ]
         },
         "thu": {
           "day_key": "thu",
@@ -113,7 +345,44 @@
           "day_en": "Thursday",
           "short_fi": "To",
           "short_en": "Thu",
-          "dishes": []
+          "dishes": [
+            {
+              "title": "Mifua sitruunakermakastikkeessa G, L *",
+              "diets": [
+                "*",
+                "G",
+                "L"
+              ]
+            },
+            {
+              "title": "Corn flakes kanaa M* Aioli",
+              "diets": []
+            },
+            {
+              "title": "Luomuhernekeittoa possun&pekonin kera G, M",
+              "diets": [
+                "G",
+                "M"
+              ]
+            },
+            {
+              "title": "Luomuhernekeittoa porkkanan&luomutofun kera G, M, SO",
+              "diets": [
+                "KASVIS"
+              ]
+            },
+            {
+              "title": "Vuohenjuustosalaatti G, L",
+              "diets": [
+                "G",
+                "L"
+              ]
+            },
+            {
+              "title": "Luomupannukakkuja, hilloa ja kermavaahtoa L, KA*",
+              "diets": []
+            }
+          ]
         },
         "fri": {
           "day_key": "fri",
@@ -121,7 +390,37 @@
           "day_en": "Friday",
           "short_fi": "Pe",
           "short_en": "Fri",
-          "dishes": []
+          "dishes": [
+            {
+              "title": "Kasvistortilla*",
+              "diets": [
+                "KASVIS"
+              ]
+            },
+            {
+              "title": "Naudanliha tortillaa*",
+              "diets": []
+            },
+            {
+              "title": "Maa-artisokkasosekeittoa G, L",
+              "diets": [
+                "G",
+                "L"
+              ]
+            },
+            {
+              "title": "Katkarapusalaatti G, L, KA*",
+              "diets": []
+            },
+            {
+              "title": "Taatelikakkua L, KA *",
+              "diets": [
+                "*",
+                "KA",
+                "L"
+              ]
+            }
+          ]
         }
       }
     },
@@ -149,79 +448,85 @@
           "short_en": "Mon",
           "dishes": [
             {
-              "title": "Pehmeä kukkakaalikeitto (L+G)",
+              "title": "Pinaattikeitto (L+G) keitettyjä kananmunia (M+G)",
               "diets": [
                 "G",
-                "L"
+                "L",
+                "M"
               ]
             },
             {
-              "title": "Factoryn lihapullat tomaatti-basilikakastikkeessa (M+G+VS) paahdetut sormisuola perunat (VE+G)",
+              "title": "Factoryn chili-lihapullat kermaisessa sipulikastikkeessa (L+G+VS) perunamuusi (L+G)",
+              "diets": [
+                "G",
+                "L",
+                "VS"
+              ]
+            },
+            {
+              "title": "Rapeaksi paistettu kanan Cordon Bleu (VL) basmatiriisi (VE+G) lime-aioli (M+G+VS)",
               "diets": [
                 "G",
                 "M",
+                "VE",
+                "VL",
+                "VS"
+              ]
+            },
+            {
+              "title": "Mausteinen kasviscurry tofulla (VE+G+VS) basmatiriisi (VE+G)",
+              "diets": [
+                "G",
+                "KASVIS",
                 "VE",
                 "VS"
               ]
             },
             {
-              "title": "Rapeaksi paistettu kana Cordon Bleu (VL) basmatiriisi (VE+G) jalapeno-majoneesi (M+G)",
+              "title": "Mokkapalat (L)",
               "diets": [
-                "G",
-                "M",
-                "VE",
-                "VL"
-              ]
-            },
-            {
-              "title": "Friteeratut kukkakaali wingsit (VE+G) paprika-majoneesi (VE+G)",
-              "diets": [
-                "G",
-                "VE"
-              ]
-            },
-            {
-              "title": "Macchiato-tuulihatut (VL)",
-              "diets": [
-                "VL"
-              ]
-            },
-            {
-              "title": "Velvety cauliflower soup (L+G)",
-              "diets": [
-                "G",
                 "L"
               ]
             },
             {
-              "title": "Factory meatballs in tomato and basil sauce (M+G+VS) roasted potatoes with sea salt flakes (VE+G)",
+              "title": "Spinach soup (L+G) boiled eggs (M+G)",
+              "diets": [
+                "G",
+                "L",
+                "M"
+              ]
+            },
+            {
+              "title": "Factory chili meatballs in creamy onion sauce (L+G+VS) mashed potatoes (L+G)",
+              "diets": [
+                "G",
+                "L",
+                "VS"
+              ]
+            },
+            {
+              "title": "Crispy chicken Cordon Bleu (VL) basmati rice (VE+G) lime aioli (M+G+VS)",
               "diets": [
                 "G",
                 "M",
+                "VE",
+                "VL",
+                "VS"
+              ]
+            },
+            {
+              "title": "Spicy vegetable curry with tofu (VE+G+VS) basmati rice (VE+G)",
+              "diets": [
+                "G",
+                "KASVIS",
                 "VE",
                 "VS"
               ]
             },
             {
-              "title": "Crispy chicken Cordon Bleu (VL) basmati rice (VE+G) jalapeño mayonnaise (M+G)",
+              "title": "Mocha brownies (L)",
               "diets": [
-                "G",
-                "M",
-                "VE",
-                "VL"
-              ]
-            },
-            {
-              "title": "Deep-fried cauliflower wings (VE+G) bell pepper mayonnaise (VE+G)",
-              "diets": [
-                "G",
-                "VE"
-              ]
-            },
-            {
-              "title": "Macchiato cream puffs (VL)",
-              "diets": [
-                "VL"
+                "L"
               ]
             }
           ]
@@ -234,30 +539,32 @@
           "short_en": "Tue",
           "dishes": [
             {
-              "title": "Tomaatti-vuohenjuustokeitto (VL+G)",
-              "diets": [
-                "G",
-                "VL"
-              ]
-            },
-            {
-              "title": "Talon carbonarakastike (L+G) spagetti (VE) parmesaani (VL+G)",
-              "diets": [
-                "G",
-                "L",
-                "VE",
-                "VL"
-              ]
-            },
-            {
-              "title": "Savulohilaatikko (L+G)",
+              "title": "Kermainen lohikeitto (L+G)",
               "diets": [
                 "G",
                 "L"
               ]
             },
             {
-              "title": "Mehevää kanan paistileikettä kermaisessa salvia kastikkeessa (L+G) riisi (VE+G)",
+              "title": "Mehevää Lyonin kanaa rintafileestä (L+G+VS) paahdettuja timjamiperunoita (VE+G)",
+              "diets": [
+                "G",
+                "L",
+                "VE",
+                "VS"
+              ]
+            },
+            {
+              "title": "Tuunaa oma tacosi: fajitalla maustettu jauhelihatäyte (M+G+VS) maissitacot (VE+G) pico de gallo (VE+G+VS)",
+              "diets": [
+                "G",
+                "M",
+                "VE",
+                "VS"
+              ]
+            },
+            {
+              "title": "creme fraiche (L+G) cheddarjuustokastike (L+G) marinoitu sipuli (VE+G)",
               "diets": [
                 "G",
                 "L",
@@ -265,11 +572,11 @@
               ]
             },
             {
-              "title": "Grillattuja tuoreita kasviksia ja savutofua chili-yrttiöljyllä (VE+G)",
+              "title": "Chili sin carne Härkiksellä (VE+G+VS) basmatiriisi (VE+G)",
               "diets": [
                 "G",
-                "KASVIS",
-                "VE"
+                "VE",
+                "VS"
               ]
             },
             {
@@ -280,42 +587,37 @@
               ]
             },
             {
-              "title": "Tomato and goat cheese soup (VL+G)",
-              "diets": [
-                "G",
-                "VL"
-              ]
-            },
-            {
-              "title": "Carbonara sauce (L+G) spaghetti (VE) parmesan (VL+G)",
-              "diets": [
-                "G",
-                "L",
-                "VE",
-                "VL"
-              ]
-            },
-            {
-              "title": "Smoked salmon casserole (L+G)",
+              "title": "Creamy salmon soup (L+G)",
               "diets": [
                 "G",
                 "L"
               ]
             },
             {
-              "title": "Juicy chicken thighs in creamy sage sauce (L+G) rice (VE+G)",
+              "title": "Juicy Lyon-style chicken breast (L+G+VS) roasted thyme potatoes (VE+G)",
               "diets": [
                 "G",
                 "L",
-                "VE"
+                "VE",
+                "VS"
               ]
             },
             {
-              "title": "Grilled fresh vegetables and smoked tofu with chili and herb oil (VE+G)",
+              "title": "Build-your-own tacos: fajita-seasoned minced meat filling (M+G+VS) corn taco shells (VE+G) pico de gallo (VE+G+VS) crème fraîche (L+G) cheddar cheese sauce (L+G) marinated onion (VE+G)",
               "diets": [
                 "G",
-                "KASVIS",
-                "VE"
+                "L",
+                "M",
+                "VE",
+                "VS"
+              ]
+            },
+            {
+              "title": "Chili sin carne with Härkis (VE+G+VS) basmati rice (VE+G)",
+              "diets": [
+                "G",
+                "VE",
+                "VS"
               ]
             },
             {
@@ -335,80 +637,12 @@
           "short_en": "Wed",
           "dishes": [
             {
-              "title": "Siskonmakkarakeitto (M+G)",
-              "diets": [
-                "G",
-                "M"
-              ]
+              "title": "Hyvää Loppiaista! Ravintola tänään kiinni.",
+              "diets": []
             },
             {
-              "title": "Uunilohta kookoscurrykastikkeella ja tuoreella korianterilla (M+G+VS) basmatiriisi (VE+G)",
-              "diets": [
-                "G",
-                "M",
-                "VE",
-                "VS"
-              ]
-            },
-            {
-              "title": "Factoryn pannupihvit kolmen pippurin kastikkeella (L+G) voilla höystetty perunamuusi (L+G)",
-              "diets": [
-                "G",
-                "L"
-              ]
-            },
-            {
-              "title": "Chilipaahdettuja grillattuja kasviksia ja Härkistä paahdetuilla mantelilastuilla (VE+G+VS)",
-              "diets": [
-                "G",
-                "VE",
-                "VS"
-              ]
-            },
-            {
-              "title": "Kaura-omena puolukkapaistos (L+G) vaniljakastike (L+G)",
-              "diets": [
-                "G",
-                "L"
-              ]
-            },
-            {
-              "title": "Traditional Finnish fresh sausage soup (M+G)",
-              "diets": [
-                "G",
-                "M"
-              ]
-            },
-            {
-              "title": "Oven-roasted salmon with coconut curry sauce and fresh coriander (M+G+VS) basmati rice (VE+G)",
-              "diets": [
-                "G",
-                "M",
-                "VE",
-                "VS"
-              ]
-            },
-            {
-              "title": "Factory pan-fried patties with three-peppercorn sauce (L+G) buttery mashed potatoes (L+G)",
-              "diets": [
-                "G",
-                "L"
-              ]
-            },
-            {
-              "title": "Chili-roasted grilled vegetables and Härkis with toasted almond flakes (VE+G+VS)",
-              "diets": [
-                "G",
-                "VE",
-                "VS"
-              ]
-            },
-            {
-              "title": "Apple, lingonberry and oat crumble (L+G) vanilla sauce (L+G)",
-              "diets": [
-                "G",
-                "L"
-              ]
+              "title": "Happy Epiphany! The restaurant is closed today.",
+              "diets": []
             }
           ]
         },
@@ -428,29 +662,27 @@
               ]
             },
             {
-              "title": "Mureaa kanan sisäfilettä sitruuna-timjamikastikkeessa (L+G) ruohosipuliperunat (VE+G)",
+              "title": "Fish & Chips- rapeaksi paistettu paneroitua kalaa (M) ranskanperunat (M+G) tartar-dippi (M+G)",
               "diets": [
                 "G",
-                "L",
-                "VE"
+                "M"
               ]
             },
             {
-              "title": "Porsaan ulkofile-noisetteja aasialaisessa teriyakikastikkeessa (M+G+VS) limeriisi (VE+G)",
+              "title": "Paahdettuja kebablastuja tomaattikastikkeessa (M+G+VS) basmatiriisi (VE+G) jogurttikastiketta (L+G)",
               "diets": [
                 "G",
+                "L",
                 "M",
                 "VE",
                 "VS"
               ]
             },
             {
-              "title": "Provencen ratatouille runsaalla tofulla ja yrteillä (VE+G+VS)",
+              "title": "Linssi-kurpitsa-Härkispataa kookoskermalla (VE+G) basmatiriisi (VE+G)",
               "diets": [
                 "G",
-                "KASVIS",
-                "VE",
-                "VS"
+                "VE"
               ]
             },
             {
@@ -477,29 +709,27 @@
               ]
             },
             {
-              "title": "Tender chicken tenderloins in lemon and thyme sauce (L+G) chive potatoes (VE+G)",
+              "title": "Fish & Chips – crispy breaded fish (M) French fries (M+G) tartar dip (M+G)",
               "diets": [
                 "G",
-                "L",
-                "VE"
+                "M"
               ]
             },
             {
-              "title": "Pork loin medallions in Asian-style teriyaki sauce (M+G+VS) lime rice (VE+G)",
+              "title": "Roasted kebab slices in tomato sauce (M+G+VS) basmati rice (VE+G) yogurt sauce (L+G)",
               "diets": [
                 "G",
+                "L",
                 "M",
                 "VE",
                 "VS"
               ]
             },
             {
-              "title": "Provençal ratatouille with tofu and herbs (VE+G+VS)",
+              "title": "Lentil, pumpkin and Härkis stew with coconut cream (VE+G) basmati rice (VE+G)",
               "diets": [
                 "G",
-                "KASVIS",
-                "VE",
-                "VS"
+                "VE"
               ]
             },
             {
@@ -531,11 +761,87 @@
               "diets": []
             },
             {
+              "title": "Paahdettu maissikeitto (L+G+VS)",
+              "diets": [
+                "G",
+                "L",
+                "VS"
+              ]
+            },
+            {
+              "title": "Yön yli haudutettu naudan briskettiä punaviinikastikkeessa (M+G) perunamuusi (L+G)",
+              "diets": [
+                "G",
+                "L",
+                "M"
+              ]
+            },
+            {
+              "title": "Paistettua kanan paistileikettä chimichurri-glaseerauksella (M+G+VS) basmatiriisi (VE+G)",
+              "diets": [
+                "G",
+                "M",
+                "VE",
+                "VS"
+              ]
+            },
+            {
+              "title": "Täyteläinen Palak Tofu kasviksilla (VE+G+VS) basmatiriisi (VE+G)",
+              "diets": [
+                "G",
+                "KASVIS",
+                "VE",
+                "VS"
+              ]
+            },
+            {
+              "title": "Talon Snickers-mousse (VL+G+sis. maapähkinää)",
+              "diets": []
+            },
+            {
               "title": "Henkilökuntamme auttaa mielellään allergeeneihin ja raaka-aineisiin liittyvissä kysymyksissä.",
               "diets": []
             },
             {
               "title": "🎉 Factory Maarinportti wishes everyone a Happy New Year 2027! 🎉",
+              "diets": []
+            },
+            {
+              "title": "Roasted corn soup (L+G+VS)",
+              "diets": [
+                "G",
+                "L",
+                "VS"
+              ]
+            },
+            {
+              "title": "Overnight slow-cooked beef brisket in red wine sauce (M+G) mashed potatoes (L+G)",
+              "diets": [
+                "G",
+                "L",
+                "M"
+              ]
+            },
+            {
+              "title": "Pan-fried chicken thighs with chimichurri glaze (M+G+VS) basmati rice (VE+G)",
+              "diets": [
+                "G",
+                "M",
+                "VE",
+                "VS"
+              ]
+            },
+            {
+              "title": "Rich Palak Tofu with vegetables (VE+G+VS) basmati rice (VE+G)",
+              "diets": [
+                "G",
+                "KASVIS",
+                "VE",
+                "VS"
+              ]
+            },
+            {
+              "title": "House Snickers mousse (VL+G+cont. peanuts)",
               "diets": []
             },
             {
