@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "generated_at": "2026-12-31T18:37:43.970542+03:00",
-    "generated_at_readable": "31.12.2026 18:37",
+    "generated_at": "2027-01-01T14:55:54.204888+03:00",
+    "generated_at_readable": "01.01.2027 14:55",
     "restaurant_count": 6,
     "area": "Otaniemi / Espoo",
     "version": "1.0.0"
@@ -1219,6 +1219,28 @@
                 "G",
                 "L"
               ]
+            },
+            {
+              "title": "MIN Veggie soup Juuressosekeittoa",
+              "price": "",
+              "diets": [
+                "G",
+                "L"
+              ]
+            },
+            {
+              "title": "MIN Lunch buffet Makeaa soijakastiketta, tofua ja kasviksia, jasmiiniriisiä ja pikkelöityä chiliä.",
+              "price": "14,40 €",
+              "diets": [
+                "M"
+              ]
+            },
+            {
+              "title": "MIN Lunch buffet Bolognesea, spaghettia ja parmesanjuustoa.",
+              "price": "",
+              "diets": [
+                "VL"
+              ]
             }
           ]
         },
@@ -1265,6 +1287,28 @@
               "price": "",
               "diets": [
                 "G",
+                "L"
+              ]
+            },
+            {
+              "title": "MIN Veggie soup Herkkusienikeittoa",
+              "price": "",
+              "diets": [
+                "G",
+                "L"
+              ]
+            },
+            {
+              "title": "MIN Lunch buffet Seitan kebab, valkosipulikastiketta, basmatiriisiä ja pitaleipää",
+              "price": "14,40 €",
+              "diets": [
+                "M"
+              ]
+            },
+            {
+              "title": "MIN Lunch buffet Paneroitua seitifilettä, tilli- voiperunoita ja piparjuuri- majoneesia",
+              "price": "",
+              "diets": [
                 "L"
               ]
             }
@@ -1315,7 +1359,66 @@
           "day_en": "Thursday",
           "short_fi": "To",
           "short_en": "Thu",
-          "dishes": []
+          "dishes": [
+            {
+              "title": "MIN Veggie soup Kevätsipuli-perunasosekeittoa",
+              "price": "",
+              "diets": [
+                "G",
+                "L"
+              ]
+            },
+            {
+              "title": "MIN Lunch buffet Halloumi-punajuurihampurilainen ja lohkoperunoita",
+              "price": "14,00 €",
+              "diets": [
+                "VL"
+              ]
+            },
+            {
+              "title": "MIN Lunch buffet Ranskankermalla ja pekonilla maustettua riistakäristystä, perunamuusia ja puolukkaa",
+              "price": "",
+              "diets": [
+                "G",
+                "L"
+              ]
+            },
+            {
+              "title": "MIN Lunch buffet Paistettuja makkaroita",
+              "price": "14,00 €",
+              "diets": [
+                "G",
+                "M"
+              ]
+            },
+            {
+              "title": "MIN Sweet",
+              "price": "",
+              "diets": []
+            },
+            {
+              "title": "MIN Veggie soup Parsakaalisosekeittoa",
+              "price": "",
+              "diets": [
+                "G",
+                "L"
+              ]
+            },
+            {
+              "title": "MIN Lunch buffet Marokkolaisia kikhernepihvejä, kasvis-taginea ja mausteista bulguria.",
+              "price": "14,40 €",
+              "diets": [
+                "M"
+              ]
+            },
+            {
+              "title": "MIN Lunch buffet Jauhelihamureketta sienikastikkeessa ja persiljaperunaa",
+              "price": "",
+              "diets": [
+                "L"
+              ]
+            }
+          ]
         },
         "fri": {
           "day_key": "fri",
@@ -1323,7 +1426,38 @@
           "day_en": "Friday",
           "short_fi": "Pe",
           "short_en": "Fri",
-          "dishes": []
+          "dishes": [
+            {
+              "title": "MIN Veggie soup Tomaatti-chili-korianterikeittoa",
+              "price": "",
+              "diets": [
+                "G",
+                "M"
+              ]
+            },
+            {
+              "title": "MIN Lunch buffet Juustolla kuorrutettu kasvis-enchiladas, riisiä, avocadocremeä, jalapenoja ja nacho sipsejä.",
+              "price": "14,40 €",
+              "diets": [
+                "L"
+              ]
+            },
+            {
+              "title": "MIN Lunch buffet Rapeaa broilerinpaistileikettä, Skånenperunaa ja remouladekastiketta.",
+              "price": "",
+              "diets": [
+                "G"
+              ]
+            },
+            {
+              "title": "MIN Sweet",
+              "price": "",
+              "diets": [
+                "G",
+                "L"
+              ]
+            }
+          ]
         }
       }
     },
